@@ -11,8 +11,9 @@ import contextlib
 import copy
 import hashlib
 import json
+import math
 import re
-from tool_identity_assurance import IdentityRecorder, assess, exit_for_result, valid_hex, stable_id
+from tool_identity_assurance import IdentityRecorder, assess, exit_for_result, valid_hex, stable_id, valid_tool_name, valid_argument_digest
 CHAT="gen_ai.chat"; ROOT="gen_ai.invoke_agent"; TOOL="gen_ai.execute_tool"
 RID="gen_ai.response.id"
 REQ="trace_assurance.request_message_digest"
@@ -38,19 +39,34 @@ def project_call(x):
     f=x["function"];args=f["arguments"]
     if isinstance(args,str):args=json.loads(args)
     return {"id":x["id"],"name":f["name"],"args":IdentityRecorder.argument_fingerprint(args)}
-def strict_json_object(raw):
+def strict_wire_json(raw):
+    """Unambiguous bounded UTF-8 JSON; reject duplicate keys at every level.
+    Reject non-standard constants AND overflowed standard floats. The same
+    decoder is used at raw outgoing and incoming wire boundaries.
+    """
     def pairs(xs):
         out={}
         for k,v in xs:
-            if k in out:raise ValueError("duplicate JSON argument key")
+            if k in out:raise ValueError("duplicate JSON key")
             out[k]=v
         return out
     def invalid(x):raise ValueError("non-JSON constant")
-    if not isinstance(raw,str):raise ValueError("unsupported tool argument representation")
-    out=json.loads(raw,object_pairs_hook=pairs,parse_constant=invalid)
-    if not isinstance(out,dict):raise ValueError("expected JSON argument object")
+    def finite(x):
+        value=float(x)
+        if not math.isfinite(value):raise ValueError("nonfinite JSON number")
+        return value
+    if isinstance(raw,bytes):data=raw;raw=data.decode("utf-8",errors="strict")
+    elif isinstance(raw,str):data=raw.encode("utf-8",errors="strict")
+    else:raise ValueError("unsupported raw JSON type")
+    if not data or len(data)>LIMIT:raise ValueError("unsupported raw JSON size")
+    try:out=json.loads(raw,object_pairs_hook=pairs,parse_constant=invalid,parse_float=finite)
+    except RecursionError as exc:raise ValueError("JSON nesting exceeds scope") from exc
+    if not isinstance(out,dict):raise ValueError("expected JSON object")
     return out
 
+def strict_json_object(raw):
+    if not isinstance(raw,str):raise ValueError("unsupported tool argument representation")
+    return strict_wire_json(raw)
 def assistant_semantic_digest(m):
     # Only canonicalize function.arguments as a strict JSON object. Preserve
     # every other field, call order, provider IDs, types, content and names.
@@ -104,6 +120,8 @@ class DeliveryRecorder:
         self.sdk=sdk;self.base=IdentityRecorder()
         self.requests=[];self.responses=[];self.pending=None
         self.callback_strings=set();self.active_callbacks=set();self.finished_callbacks=set();self.events=[];self.complete=True;self.sealed=False
+    def invalidate(self):
+        self.complete=False
     def observe_request(self,request_key,body):
         if self.sealed or not self.complete:return
         try:
@@ -118,7 +136,7 @@ class DeliveryRecorder:
     def observe_response(self,request_key,status,body):
         if self.sealed or not self.complete:return
         try:
-            if self.pending is None or request_key!=self.pending or status!=200:raise ValueError("unpaired request")
+            if self.pending is None or request_key!=self.pending or type(status) is not int or status!=200:raise ValueError("unpaired request")
             span=self.sdk.get_current_span();link=span_link(span,CHAT)
             req=self.requests[-1]
             if any(req[k]!=link[k] for k in link):raise ValueError("request-response span context mismatch")
@@ -148,14 +166,16 @@ class DeliveryRecorder:
         try:
             body=req.content
             if len(body)>LIMIT:raise ValueError("too large")
-            self.observe_request(id(req),json.loads(body))
-        except (ValueError,TypeError,AttributeError):self.complete=False
+            self.observe_request(id(req),strict_wire_json(body))
+        except (ValueError,TypeError,AttributeError,UnicodeError,RecursionError):
+            self.invalidate();raise
     async def response_hook(self,response):
         try:
             data=await response.aread()
             if len(data)>LIMIT:raise ValueError("too large")
-            self.observe_response(id(response.request),response.status_code,json.loads(data))
-        except (ValueError,TypeError,AttributeError):self.complete=False
+            self.observe_response(id(response.request),response.status_code,strict_wire_json(data))
+        except (ValueError,TypeError,AttributeError,UnicodeError,RecursionError):
+            self.invalidate();raise
     @contextlib.contextmanager
     def invocation(self,call_id,tool,args):
         # This is an observational guard, not permission/production enforcement.
@@ -202,9 +222,45 @@ class DeliveryRecorder:
                 "identity":record,"requests":copy.deepcopy(self.requests),"responses":copy.deepcopy(self.responses),
                 "text_callback_ids":sorted(self.callback_strings),"events":copy.deepcopy(self.events)}
 
+def canonical_projected_message(message):
+    """Validate the bounded, redacted projection's shape, not original content."""
+    if not isinstance(message,dict) or message.get("role") not in ("system","developer","user","assistant","tool") or not valid_hex(message.get("message_digest"),64):return False
+    role=message["role"];keys={"role","message_digest"}
+    if role=="assistant":
+        keys.add("assistant_semantic_digest")
+        if not valid_hex(message.get("assistant_semantic_digest"),64):return False
+        if "calls" in message:
+            keys.add("calls");calls=message["calls"]
+            if not isinstance(calls,list) or not calls:return False
+            if any(not isinstance(c,dict) or set(c)!={"id","name","args"} or not stable_id(c.get("id")) or not valid_tool_name(c.get("name")) or not valid_argument_digest(c.get("args")) for c in calls):return False
+            if len({c["id"] for c in calls})!=len(calls):return False
+    if role=="tool":
+        keys.update({"id","content_digest"})
+        if not stable_id(message.get("id")) or not valid_hex(message.get("content_digest"),64):return False
+    return set(message)==keys
+
+def canonical_delivery_shape(record):
+    """Refuse unsupported projection types before classifying discrepancies."""
+    if set(record)!={"schema","complete","identity","requests","responses","text_callback_ids","events"}:return False
+    identity=record["identity"]
+    if not isinstance(identity,dict) or set(identity)!={"schema","native_coverage_complete","capture_complete","native_wire","actual_reads","sdk_spans"}:return False
+    requests=record["requests"];responses=record["responses"];wire=identity["native_wire"];actual=identity["actual_reads"];spans=identity["sdk_spans"]
+    if not all(isinstance(x,list) for x in (requests,responses,wire,actual,spans)):return False
+    for req in requests:
+        if not isinstance(req,dict) or set(req)!={"trace_id","span_id","messages","message_digest","delivery_digest","assistant_semantic_digest"} or not isinstance(req["messages"],list) or not 1<=len(req["messages"])<=128 or not all(canonical_projected_message(x) for x in req["messages"]):return False
+    for resp in responses:
+        if not isinstance(resp,dict) or set(resp)!={"trace_id","span_id","response_id","tokens","assistant","finish_reason"} or not isinstance(resp["tokens"],list) or len(resp["tokens"])!=2 or not all(valid_count(x) for x in resp["tokens"]) or not canonical_projected_message(resp["assistant"]) or resp["assistant"]["role"]!="assistant":return False
+    for w in wire:
+        if not isinstance(w,dict) or type(w.get("http")) is not int or w["http"]!=200:return False
+    for e in actual:
+        if not isinstance(e,dict) or e.get("binding_status")!="BOUND_EXISTING_SPAN":return False
+    ids=record["text_callback_ids"]
+    return isinstance(ids,list) and all(stable_id(x) for x in ids) and len(ids)==len(set(ids))
+
 def causal_order(events,ids):
     if not isinstance(events,list) or len(events)!=10:return False
     if events[:2]!=[{"event":"request","model_index":1},{"event":"response","model_index":1}] or events[-2:]!=[{"event":"request","model_index":2},{"event":"response","model_index":2}]:return False
+    if any(not isinstance(e,dict) or type(e.get("model_index")) is not int for e in events[:2]+events[-2:]):return False
     state={i:0 for i in ids};kinds=["callback_start","callback_result","callback_end"]
     for e in events[2:-2]:
         if not isinstance(e,dict) or set(e)!={"event","id"} or e["id"] not in state:return False
@@ -219,6 +275,7 @@ def evaluate(record):
     """
     try:
         if record.get("schema")!="trace-assurance/delivery-held-v1" or record.get("complete") is not True:return "UNKNOWN_INCOMPLETE"
+        if not canonical_delivery_shape(record):return "UNKNOWN_MALFORMED_PROJECTION"
         identity=record["identity"];base=assess(identity)
         base_exit=exit_for_result(base)
         if base_exit==1:return "BASE_TOOL_IDENTITY_CONFIRMED_MISMATCH"

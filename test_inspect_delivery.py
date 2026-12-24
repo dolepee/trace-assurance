@@ -1,6 +1,7 @@
 import copy,unittest,tempfile
 from pathlib import Path
 from inspect_delivery import inspect,load,root
+from test_rc8_canonical import CASES,mutate
 X=load(root/'evidence/p6-native-minimized.json');H=load(root/'evidence/p6-hosted-readback-redacted.json')
 class Tests(unittest.TestCase):
  def test_exact(self):
@@ -18,6 +19,12 @@ class Tests(unittest.TestCase):
   with tempfile.TemporaryDirectory() as d:
    p=Path(d)/'deep.json';p.write_text('['*10000+'0'+']'*10000)
    with self.assertRaisesRegex(ValueError,'nesting'):load(p)
+ def test_malformed_witness_cases_unknown(self):
+  for i in (0,1):
+   for case in CASES:
+    with self.subTest(i=i,case=case):
+     x=copy.deepcopy(X);mutate(x['runs'][i]['witness'],case)
+     with self.assertRaisesRegex(ValueError,'witness verdict'):inspect(x,H)
  def test_duplicate_rows_rejected(self):
   h=copy.deepcopy(H);h['rows'][0]=h['rows'][1]
   with self.assertRaises(ValueError):inspect(X,h)

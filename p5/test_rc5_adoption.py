@@ -2,7 +2,8 @@ import asyncio,json,unittest,contextlib
 import httpx
 from pydantic_delivery_adapter import observing_transport,isolated_tool_scope
 class Rec:
- def __init__(self):self.reqs=[];self.resps=[]
+ def __init__(self):self.reqs=[];self.resps=[];self.complete=True
+ def invalidate(self):self.complete=False
  def observe_request(self,i,b):self.reqs.append((i,b))
  def observe_response(self,i,s,b):self.resps.append((i,s,b))
 class Tests(unittest.TestCase):
