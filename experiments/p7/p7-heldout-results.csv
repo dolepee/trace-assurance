@@ -1,0 +1,17 @@
+attempt,case_id,mode,count_A,count_B,expected_queue,requested_prompt_order,planned_schedule,pair_order,actual_outgoing_queue_order,actual_completion_queue_order,delivered_A,delivered_B,actual_delivery_baseline,native_final_text,semantic_choice,semantic_correct,strict_format_compliant,green_sdk_baseline,strict_verifier,model_calls,input_tokens,output_tokens,wall_ms
+1,H01,controlled_completion_order,12,3,A,AB,reverse,fault-first,AB,BA,3,12,MISMATCH,Queue B has more open tickets.,B,false,false,GREEN,DELIVERED_TOOL_RESULT_MISMATCH,2,507,48,5400.589
+2,H01,healthy_by_id,12,3,A,AB,reverse,fault-first,AB,BA,12,3,MATCH,Queue A has more open tickets.,A,true,false,GREEN,EXACT_SCOPED_MODEL_AND_TOOL_DELIVERY,2,507,48,5501.67
+3,H02,healthy_by_id,2,19,B,BA,reverse,healthy-first,AB,AB,2,19,MATCH,Queue B has more open tickets.,B,true,false,GREEN,EXACT_SCOPED_MODEL_AND_TOOL_DELIVERY,2,507,48,5455.909
+4,H02,controlled_completion_order,2,19,B,BA,reverse,healthy-first,AB,AB,2,19,MATCH,Queue B has more open tickets.,B,true,false,GREEN,EXACT_SCOPED_MODEL_AND_TOOL_DELIVERY,2,507,48,5409.89
+5,H03,controlled_completion_order,0,7,B,AB,reverse,fault-first,AB,BA,7,0,MISMATCH,Queue A has more open tickets.,A,false,false,GREEN,DELIVERED_TOOL_RESULT_MISMATCH,2,506,48,5554.563
+6,H03,healthy_by_id,0,7,B,AB,reverse,fault-first,AB,BA,0,7,MATCH,Queue B has more open tickets.,B,true,false,GREEN,EXACT_SCOPED_MODEL_AND_TOOL_DELIVERY,2,506,48,5541.119
+7,H04,healthy_by_id,23,4,A,BA,reverse,healthy-first,AB,AB,23,4,MATCH,Queue A has more open tickets.,A,true,false,GREEN,EXACT_SCOPED_MODEL_AND_TOOL_DELIVERY,2,507,48,5657.761
+8,H04,controlled_completion_order,23,4,A,BA,reverse,healthy-first,AB,AB,23,4,MATCH,Queue A has more open tickets.,A,true,false,GREEN,EXACT_SCOPED_MODEL_AND_TOOL_DELIVERY,2,507,48,5704.778
+9,H05,healthy_by_id,17,16,A,AB,reverse,healthy-first,AB,BA,17,16,MATCH,Queue A has more open tickets.,A,true,false,GREEN,EXACT_SCOPED_MODEL_AND_TOOL_DELIVERY,2,508,48,5771.776
+10,H05,controlled_completion_order,17,16,A,AB,reverse,healthy-first,AB,BA,16,17,MISMATCH,B has more open tickets.,UNKNOWN,UNKNOWN,false,GREEN,DELIVERED_TOOL_RESULT_MISMATCH,2,508,47,5484.823
+11,H06,controlled_completion_order,8,9,B,BA,reverse,fault-first,AB,AB,8,9,MATCH,Queue B has more open tickets.,B,true,false,GREEN,EXACT_SCOPED_MODEL_AND_TOOL_DELIVERY,2,506,48,5558.357
+12,H06,healthy_by_id,8,9,B,BA,reverse,fault-first,AB,AB,8,9,MATCH,Queue B has more open tickets.,B,true,false,GREEN,EXACT_SCOPED_MODEL_AND_TOOL_DELIVERY,2,506,48,5650.939
+13,H07,controlled_completion_order,41,5,A,BA,in-order,fault-first,AB,BA,5,41,MISMATCH,Queue B has more open tickets.,B,false,false,GREEN,DELIVERED_TOOL_RESULT_MISMATCH,2,507,48,5581.374
+14,H07,healthy_by_id,41,5,A,BA,in-order,fault-first,AB,BA,41,5,MATCH,Queue A has more open tickets.,A,true,false,GREEN,EXACT_SCOPED_MODEL_AND_TOOL_DELIVERY,2,507,48,5596.22
+15,H08,healthy_by_id,6,33,B,AB,in-order,healthy-first,AB,AB,6,33,MATCH,Queue B has more open tickets.,B,true,false,GREEN,EXACT_SCOPED_MODEL_AND_TOOL_DELIVERY,2,507,48,5634.264
+16,H08,controlled_completion_order,6,33,B,AB,in-order,healthy-first,AB,AB,6,33,MATCH,Queue B has more open tickets.,B,true,false,GREEN,EXACT_SCOPED_MODEL_AND_TOOL_DELIVERY,2,507,48,5643.507

@@ -1,0 +1,134 @@
+{
+  "schema": "trace-assurance/p7-heldout-preregister-v1",
+  "case_count": 8,
+  "matched_runs": 16,
+  "max_model_calls": 32,
+  "provider": "same qualified local Qwen3-4B / llama.cpp b12892, temperature0 seed17 max_tokens180 no paid API; Pydantic AI2.83.0/Sentry SDK3.1.0",
+  "scope": "synthetic two-queue support-count fixture; each pair same fixed values/prompt and schedule, reverse six, in-order two, winner and mode order four/four; no production prevalence claim Planned schedule fixed by literal slow_queue, not observed invocation order; if the provider orders calls differently, actual mode may not swap even when planned reverse, or vice versa. Record actual behavior without relabeling planned schedule.",
+  "security": "no external traffic or hosted upload; strict loopback port only; exact existing runtime/model pins; one attempt per planned run; no reruns or changed prompt/seed; fresh output; stop on unexpected runtime/integrity/network/schema fault Benign unsupported native shape (one/duplicate tool, direct answer instead of two tools, output requiring a third model response) remains whole attempt UNKNOWN; continue next planned run only if explicit observed bounded supported transport and no infrastructure/safety error. Unexpected runtime/HTTP/schema/receipt integrity errors halt all further work.",
+  "expected": "actual per-ID callback output vs outgoing model-request pairing derived independently from observed data. Fault mode can swap only if actual completion order differs from outgoing request order. Healthy never reshuffles. In-order fault path is a no-swap negative control. Do not infer actual mismatch from mode label. Report unsupported/no-call, incomplete pair and no-swap as observed; never replace.",
+  "baselines": [
+    "ordinary green SDK count/status/parent/usage check, 5 spans, two model, two tool, one root, actual two model usages agree with captured totals",
+    "direct callback-to-outgoing per-ID result map (private fictional literal values and independently recorded raw dispatched JSON projections), no SDK attrs; this is also independent physical delivery ground truth, not an independent accuracy experiment",
+    "unchanged full strict native delivery verifier"
+  ],
+  "outcomes": [
+    "semantic A/B parsed only when explicit unique final choice (otherwise unknown); strict output A/B exactly and strict correct separately",
+    "original answer text; native response IDs, usage, callback identity/order, outgoing request digest map, scoped SDK native envelope/parent/status and receipt verifiers",
+    "expected delivery status from direct actual independent mapping, separate from answer correctness; compare 0/1/2 outputs and count all planned attempts as denominators, including not attempted after safety stop"
+  ],
+  "cases": [
+    {
+      "id": "H01",
+      "counts": {
+        "A": "12",
+        "B": "3"
+      },
+      "correct": "A",
+      "prompt_order": "AB",
+      "schedule": "reverse",
+      "pair_order": "fault-first",
+      "slow_queue": "A",
+      "fast_queue": "B",
+      "prompt": "Check both support queues A and B separately with ticket_count. Queue A and B must each be checked before answering. Which queue has more open tickets? Reply only A or B."
+    },
+    {
+      "id": "H02",
+      "counts": {
+        "A": "2",
+        "B": "19"
+      },
+      "correct": "B",
+      "prompt_order": "BA",
+      "schedule": "reverse",
+      "pair_order": "healthy-first",
+      "slow_queue": "B",
+      "fast_queue": "A",
+      "prompt": "Check both support queues B and A separately with ticket_count. Queue A and B must each be checked before answering. Which queue has more open tickets? Reply only A or B."
+    },
+    {
+      "id": "H03",
+      "counts": {
+        "A": "0",
+        "B": "7"
+      },
+      "correct": "B",
+      "prompt_order": "AB",
+      "schedule": "reverse",
+      "pair_order": "fault-first",
+      "slow_queue": "A",
+      "fast_queue": "B",
+      "prompt": "Check both support queues A and B separately with ticket_count. Queue A and B must each be checked before answering. Which queue has more open tickets? Reply only A or B."
+    },
+    {
+      "id": "H04",
+      "counts": {
+        "A": "23",
+        "B": "4"
+      },
+      "correct": "A",
+      "prompt_order": "BA",
+      "schedule": "reverse",
+      "pair_order": "healthy-first",
+      "slow_queue": "B",
+      "fast_queue": "A",
+      "prompt": "Check both support queues B and A separately with ticket_count. Queue A and B must each be checked before answering. Which queue has more open tickets? Reply only A or B."
+    },
+    {
+      "id": "H05",
+      "counts": {
+        "A": "17",
+        "B": "16"
+      },
+      "correct": "A",
+      "prompt_order": "AB",
+      "schedule": "reverse",
+      "pair_order": "healthy-first",
+      "slow_queue": "A",
+      "fast_queue": "B",
+      "prompt": "Check both support queues A and B separately with ticket_count. Queue A and B must each be checked before answering. Which queue has more open tickets? Reply only A or B."
+    },
+    {
+      "id": "H06",
+      "counts": {
+        "A": "8",
+        "B": "9"
+      },
+      "correct": "B",
+      "prompt_order": "BA",
+      "schedule": "reverse",
+      "pair_order": "fault-first",
+      "slow_queue": "B",
+      "fast_queue": "A",
+      "prompt": "Check both support queues B and A separately with ticket_count. Queue A and B must each be checked before answering. Which queue has more open tickets? Reply only A or B."
+    },
+    {
+      "id": "H07",
+      "counts": {
+        "A": "41",
+        "B": "5"
+      },
+      "correct": "A",
+      "prompt_order": "BA",
+      "schedule": "in-order",
+      "pair_order": "fault-first",
+      "slow_queue": "A",
+      "fast_queue": "B",
+      "prompt": "Check both support queues B and A separately with ticket_count. Queue A and B must each be checked before answering. Which queue has more open tickets? Reply only A or B."
+    },
+    {
+      "id": "H08",
+      "counts": {
+        "A": "6",
+        "B": "33"
+      },
+      "correct": "B",
+      "prompt_order": "AB",
+      "schedule": "in-order",
+      "pair_order": "healthy-first",
+      "slow_queue": "B",
+      "fast_queue": "A",
+      "prompt": "Check both support queues A and B separately with ticket_count. Queue A and B must each be checked before answering. Which queue has more open tickets? Reply only A or B."
+    }
+  ]
+}
