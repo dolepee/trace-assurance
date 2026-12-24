@@ -1,0 +1,2 @@
+# Core verifier and core tests require no packages. Optional existing adapter unit test only.
+httpx==0.28.1
