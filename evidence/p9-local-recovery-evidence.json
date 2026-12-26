@@ -1,0 +1,3714 @@
+{
+  "cases": [
+    {
+      "actual_callback_digests": [
+        {
+          "content_sha256": "4e07408562bedb8b60ce05c1decfe3ad16b72230967de01f640b7e4729b49fce",
+          "id": "JGAGwUZYGNeo3wfDHS7BCz4LAkXm5bbB"
+        },
+        {
+          "content_sha256": "6b51d431df5d7f141cbececcf79edf3dd861c3b4069f0b11661a3eefacbba918",
+          "id": "U0ypFC5iAxlJJPcsoMjVSNq2ZUaK0aA6"
+        }
+      ],
+      "actual_minimized_sdk_spans": [
+        {
+          "attributes": {
+            "gen_ai.agent.name": {
+              "type": "string",
+              "value": "agent"
+            },
+            "gen_ai.operation.name": {
+              "type": "string",
+              "value": "chat"
+            },
+            "gen_ai.provider.name": {
+              "type": "string",
+              "value": "openai"
+            },
+            "gen_ai.request.max_tokens": {
+              "type": "integer",
+              "value": 180
+            },
+            "gen_ai.request.model": {
+              "type": "string",
+              "value": "qwen3-local"
+            },
+            "gen_ai.request.temperature": {
+              "type": "double",
+              "value": 0.0
+            },
+            "gen_ai.response.id": {
+              "type": "string",
+              "value": "chatcmpl-MmYxxQLCLzMMXtv1JQcdzpEaNTMd194C"
+            },
+            "gen_ai.response.model": {
+              "type": "string",
+              "value": "qwen3-local"
+            },
+            "gen_ai.usage.cache_creation.input_tokens": {
+              "type": "integer",
+              "value": 0
+            },
+            "gen_ai.usage.cache_read.input_tokens": {
+              "type": "integer",
+              "value": 0
+            },
+            "gen_ai.usage.input_tokens": {
+              "type": "integer",
+              "value": 223
+            },
+            "gen_ai.usage.output_tokens": {
+              "type": "integer",
+              "value": 40
+            },
+            "gen_ai.usage.total_tokens": {
+              "type": "integer",
+              "value": 263
+            },
+            "sentry.environment": {
+              "type": "string",
+              "value": "trace-assurance-p9-local-recovery"
+            },
+            "sentry.op": {
+              "type": "string",
+              "value": "gen_ai.chat"
+            },
+            "sentry.origin": {
+              "type": "string",
+              "value": "auto.ai.pydantic_ai"
+            },
+            "sentry.sdk.name": {
+              "type": "string",
+              "value": "sentry.python"
+            },
+            "sentry.sdk.version": {
+              "type": "string",
+              "value": "3.1.0"
+            },
+            "sentry.segment.id": {
+              "type": "string",
+              "value": "ae2a9aa8e0672dd2"
+            },
+            "sentry.segment.name": {
+              "type": "string",
+              "value": "invoke_agent agent"
+            },
+            "sentry.trace_lifecycle": {
+              "type": "string",
+              "value": "stream"
+            },
+            "trace_assurance.delivered_results_digest": {
+              "type": "string",
+              "value": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+            },
+            "trace_assurance.request_assistant_semantic_digest": {
+              "type": "string",
+              "value": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+            },
+            "trace_assurance.request_message_digest": {
+              "type": "string",
+              "value": "65f57233e14d64154f31d396c2f387a6fef975511bc2853d7e1c36833a7d5aa1"
+            },
+            "trace_assurance.response_assistant_projection_digest": {
+              "type": "string",
+              "value": "5760fdcd0d76fb7fc08086b1d77c083944b052cc0f49df008b7499bd808af2c5"
+            }
+          },
+          "end_timestamp": 1798300177.701434,
+          "is_segment": false,
+          "name": "chat qwen3-local",
+          "parent_span_id": "ae2a9aa8e0672dd2",
+          "span_id": "a1cd9ec59c6d4dec",
+          "start_timestamp": 1798300174.866304,
+          "status": "ok",
+          "trace_id": "c35441078ce049159fd26014b12a9b98"
+        },
+        {
+          "attributes": {
+            "gen_ai.agent.name": {
+              "type": "string",
+              "value": "agent"
+            },
+            "gen_ai.operation.name": {
+              "type": "string",
+              "value": "execute_tool"
+            },
+            "gen_ai.tool.call.id": {
+              "type": "string",
+              "value": "JGAGwUZYGNeo3wfDHS7BCz4LAkXm5bbB"
+            },
+            "gen_ai.tool.name": {
+              "type": "string",
+              "value": "ticket_count"
+            },
+            "sentry.environment": {
+              "type": "string",
+              "value": "trace-assurance-p9-local-recovery"
+            },
+            "sentry.op": {
+              "type": "string",
+              "value": "gen_ai.execute_tool"
+            },
+            "sentry.origin": {
+              "type": "string",
+              "value": "auto.ai.pydantic_ai"
+            },
+            "sentry.sdk.name": {
+              "type": "string",
+              "value": "sentry.python"
+            },
+            "sentry.sdk.version": {
+              "type": "string",
+              "value": "3.1.0"
+            },
+            "sentry.segment.id": {
+              "type": "string",
+              "value": "ae2a9aa8e0672dd2"
+            },
+            "sentry.segment.name": {
+              "type": "string",
+              "value": "invoke_agent agent"
+            },
+            "sentry.trace_lifecycle": {
+              "type": "string",
+              "value": "stream"
+            },
+            "trace_assurance.callback_result_digest": {
+              "type": "string",
+              "value": "4e07408562bedb8b60ce05c1decfe3ad16b72230967de01f640b7e4729b49fce"
+            }
+          },
+          "end_timestamp": 1798300177.724397,
+          "is_segment": false,
+          "name": "execute_tool ticket_count",
+          "parent_span_id": "ae2a9aa8e0672dd2",
+          "span_id": "92ce40122fd40958",
+          "start_timestamp": 1798300177.703184,
+          "status": "ok",
+          "trace_id": "c35441078ce049159fd26014b12a9b98"
+        },
+        {
+          "attributes": {
+            "gen_ai.agent.name": {
+              "type": "string",
+              "value": "agent"
+            },
+            "gen_ai.operation.name": {
+              "type": "string",
+              "value": "execute_tool"
+            },
+            "gen_ai.tool.call.id": {
+              "type": "string",
+              "value": "U0ypFC5iAxlJJPcsoMjVSNq2ZUaK0aA6"
+            },
+            "gen_ai.tool.name": {
+              "type": "string",
+              "value": "ticket_count"
+            },
+            "sentry.environment": {
+              "type": "string",
+              "value": "trace-assurance-p9-local-recovery"
+            },
+            "sentry.op": {
+              "type": "string",
+              "value": "gen_ai.execute_tool"
+            },
+            "sentry.origin": {
+              "type": "string",
+              "value": "auto.ai.pydantic_ai"
+            },
+            "sentry.sdk.name": {
+              "type": "string",
+              "value": "sentry.python"
+            },
+            "sentry.sdk.version": {
+              "type": "string",
+              "value": "3.1.0"
+            },
+            "sentry.segment.id": {
+              "type": "string",
+              "value": "ae2a9aa8e0672dd2"
+            },
+            "sentry.segment.name": {
+              "type": "string",
+              "value": "invoke_agent agent"
+            },
+            "sentry.trace_lifecycle": {
+              "type": "string",
+              "value": "stream"
+            },
+            "trace_assurance.callback_result_digest": {
+              "type": "string",
+              "value": "6b51d431df5d7f141cbececcf79edf3dd861c3b4069f0b11661a3eefacbba918"
+            }
+          },
+          "end_timestamp": 1798300177.824192,
+          "is_segment": false,
+          "name": "execute_tool ticket_count",
+          "parent_span_id": "ae2a9aa8e0672dd2",
+          "span_id": "b380c98205f67955",
+          "start_timestamp": 1798300177.702944,
+          "status": "ok",
+          "trace_id": "c35441078ce049159fd26014b12a9b98"
+        },
+        {
+          "attributes": {
+            "gen_ai.agent.name": {
+              "type": "string",
+              "value": "agent"
+            },
+            "gen_ai.operation.name": {
+              "type": "string",
+              "value": "chat"
+            },
+            "gen_ai.provider.name": {
+              "type": "string",
+              "value": "openai"
+            },
+            "gen_ai.request.max_tokens": {
+              "type": "integer",
+              "value": 180
+            },
+            "gen_ai.request.model": {
+              "type": "string",
+              "value": "qwen3-local"
+            },
+            "gen_ai.request.temperature": {
+              "type": "double",
+              "value": 0.0
+            },
+            "gen_ai.response.id": {
+              "type": "string",
+              "value": "chatcmpl-WPB89MnACBdL4KmTAyKPtBvlGF9ipTTq"
+            },
+            "gen_ai.response.model": {
+              "type": "string",
+              "value": "qwen3-local"
+            },
+            "gen_ai.usage.cache_creation.input_tokens": {
+              "type": "integer",
+              "value": 0
+            },
+            "gen_ai.usage.cache_read.input_tokens": {
+              "type": "integer",
+              "value": 0
+            },
+            "gen_ai.usage.input_tokens": {
+              "type": "integer",
+              "value": 284
+            },
+            "gen_ai.usage.output_tokens": {
+              "type": "integer",
+              "value": 8
+            },
+            "gen_ai.usage.total_tokens": {
+              "type": "integer",
+              "value": 292
+            },
+            "sentry.environment": {
+              "type": "string",
+              "value": "trace-assurance-p9-local-recovery"
+            },
+            "sentry.op": {
+              "type": "string",
+              "value": "gen_ai.chat"
+            },
+            "sentry.origin": {
+              "type": "string",
+              "value": "auto.ai.pydantic_ai"
+            },
+            "sentry.sdk.name": {
+              "type": "string",
+              "value": "sentry.python"
+            },
+            "sentry.sdk.version": {
+              "type": "string",
+              "value": "3.1.0"
+            },
+            "sentry.segment.id": {
+              "type": "string",
+              "value": "ae2a9aa8e0672dd2"
+            },
+            "sentry.segment.name": {
+              "type": "string",
+              "value": "invoke_agent agent"
+            },
+            "sentry.trace_lifecycle": {
+              "type": "string",
+              "value": "stream"
+            },
+            "trace_assurance.delivered_results_digest": {
+              "type": "string",
+              "value": "29fb18908a2c8c0b8c99f9e274809e0231a698c594978f3f3398da6d42f5c944"
+            },
+            "trace_assurance.gate.decision": {
+              "type": "string",
+              "value": "ALLOW"
+            },
+            "trace_assurance.gate.dispatch_authorized": {
+              "type": "boolean",
+              "value": true
+            },
+            "trace_assurance.gate.reason": {
+              "type": "string",
+              "value": "exact_scoped_pre_dispatch"
+            },
+            "trace_assurance.recovery.candidate_decision": {
+              "type": "string",
+              "value": "BLOCK_MISMATCH"
+            },
+            "trace_assurance.recovery.candidate_reason": {
+              "type": "string",
+              "value": "delivered_result"
+            },
+            "trace_assurance.recovery.candidate_sha256": {
+              "type": "string",
+              "value": "e3c375b43d266131e984a2d2bef385a38e61daaa3d2b2716dde66e57c56906c8"
+            },
+            "trace_assurance.recovery.outcome": {
+              "type": "string",
+              "value": "RECOVERED_BEFORE_DISPATCH"
+            },
+            "trace_assurance.recovery.repaired_sha256": {
+              "type": "string",
+              "value": "aeef6bfcc3d29e27875122c61ad603616090012439b2368c12c4da5688396486"
+            },
+            "trace_assurance.request_assistant_semantic_digest": {
+              "type": "string",
+              "value": "fcd1e11f354aa14e0ac656a44de32d9bfafbbc5caf5974a3710655d6bb4e7622"
+            },
+            "trace_assurance.request_message_digest": {
+              "type": "string",
+              "value": "94461ea53de596d1755d4ada75ddff26fbb4a5bc0e7dda17f2115b9d62778829"
+            },
+            "trace_assurance.response_assistant_projection_digest": {
+              "type": "string",
+              "value": "0b00bc9b9e3163e353d24b2e67c49cbb5a47b34203b85cfd47e051bf936bc8bb"
+            }
+          },
+          "end_timestamp": 1798300180.427704,
+          "is_segment": false,
+          "name": "chat qwen3-local",
+          "parent_span_id": "ae2a9aa8e0672dd2",
+          "span_id": "b51dfb7322457e39",
+          "start_timestamp": 1798300177.825274,
+          "status": "ok",
+          "trace_id": "c35441078ce049159fd26014b12a9b98"
+        },
+        {
+          "attributes": {
+            "gen_ai.agent.name": {
+              "type": "string",
+              "value": "agent"
+            },
+            "gen_ai.operation.name": {
+              "type": "string",
+              "value": "invoke_agent"
+            },
+            "sentry.environment": {
+              "type": "string",
+              "value": "trace-assurance-p9-local-recovery"
+            },
+            "sentry.op": {
+              "type": "string",
+              "value": "gen_ai.invoke_agent"
+            },
+            "sentry.origin": {
+              "type": "string",
+              "value": "auto.ai.pydantic_ai"
+            },
+            "sentry.platform": {
+              "type": "string",
+              "value": "python"
+            },
+            "sentry.sdk.integrations": {
+              "type": "array",
+              "value": [
+                "pydantic_ai"
+              ]
+            },
+            "sentry.sdk.name": {
+              "type": "string",
+              "value": "sentry.python"
+            },
+            "sentry.sdk.version": {
+              "type": "string",
+              "value": "3.1.0"
+            },
+            "sentry.segment.id": {
+              "type": "string",
+              "value": "ae2a9aa8e0672dd2"
+            },
+            "sentry.segment.name": {
+              "type": "string",
+              "value": "invoke_agent agent"
+            },
+            "sentry.segment.name.source": {
+              "type": "string",
+              "value": "custom"
+            },
+            "sentry.trace_lifecycle": {
+              "type": "string",
+              "value": "stream"
+            }
+          },
+          "end_timestamp": 1798300180.428632,
+          "is_segment": true,
+          "name": "invoke_agent agent",
+          "span_id": "ae2a9aa8e0672dd2",
+          "start_timestamp": 1798300174.864877,
+          "status": "ok",
+          "trace_id": "c35441078ce049159fd26014b12a9b98"
+        }
+      ],
+      "actual_provider_dispatches": 2,
+      "attempt": 1,
+      "attempted_model_requests": 2,
+      "candidate_body_sha256": "e3c375b43d266131e984a2d2bef385a38e61daaa3d2b2716dde66e57c56906c8",
+      "candidate_decision": [
+        "BLOCK_MISMATCH",
+        "delivered_result"
+      ],
+      "candidate_delivered_digests": [
+        {
+          "content_sha256": "4e07408562bedb8b60ce05c1decfe3ad16b72230967de01f640b7e4729b49fce",
+          "id": "U0ypFC5iAxlJJPcsoMjVSNq2ZUaK0aA6"
+        },
+        {
+          "content_sha256": "6b51d431df5d7f141cbececcf79edf3dd861c3b4069f0b11661a3eefacbba918",
+          "id": "JGAGwUZYGNeo3wfDHS7BCz4LAkXm5bbB"
+        }
+      ],
+      "candidate_map": "MISMATCH",
+      "case_id": "H01",
+      "controlled_snapshot_fault": false,
+      "final_attempted_delivery_digests": [
+        {
+          "content_sha256": "6b51d431df5d7f141cbececcf79edf3dd861c3b4069f0b11661a3eefacbba918",
+          "id": "U0ypFC5iAxlJJPcsoMjVSNq2ZUaK0aA6"
+        },
+        {
+          "content_sha256": "4e07408562bedb8b60ce05c1decfe3ad16b72230967de01f640b7e4729b49fce",
+          "id": "JGAGwUZYGNeo3wfDHS7BCz4LAkXm5bbB"
+        }
+      ],
+      "final_attempted_map": "MATCH",
+      "gate_decision": [
+        "ALLOW",
+        "exact_scoped_pre_dispatch"
+      ],
+      "gate_qualified": true,
+      "gate_snapshot_original": [
+        {
+          "attrs": {
+            "gen_ai.response.id": "chatcmpl-MmYxxQLCLzMMXtv1JQcdzpEaNTMd194C",
+            "gen_ai.usage.input_tokens": 223,
+            "gen_ai.usage.output_tokens": 40,
+            "sentry.op": "gen_ai.chat",
+            "trace_assurance.delivered_results_digest": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+            "trace_assurance.request_assistant_semantic_digest": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+            "trace_assurance.request_message_digest": "65f57233e14d64154f31d396c2f387a6fef975511bc2853d7e1c36833a7d5aa1",
+            "trace_assurance.response_assistant_projection_digest": "5760fdcd0d76fb7fc08086b1d77c083944b052cc0f49df008b7499bd808af2c5"
+          },
+          "name": "chat qwen3-local",
+          "parent_span_id": "ae2a9aa8e0672dd2",
+          "span_id": "a1cd9ec59c6d4dec",
+          "status": "ok",
+          "trace_id": "c35441078ce049159fd26014b12a9b98"
+        },
+        {
+          "attrs": {
+            "gen_ai.tool.call.id": "JGAGwUZYGNeo3wfDHS7BCz4LAkXm5bbB",
+            "gen_ai.tool.name": "ticket_count",
+            "sentry.op": "gen_ai.execute_tool",
+            "trace_assurance.callback_result_digest": "4e07408562bedb8b60ce05c1decfe3ad16b72230967de01f640b7e4729b49fce"
+          },
+          "name": "execute_tool ticket_count",
+          "parent_span_id": "ae2a9aa8e0672dd2",
+          "span_id": "92ce40122fd40958",
+          "status": "ok",
+          "trace_id": "c35441078ce049159fd26014b12a9b98"
+        },
+        {
+          "attrs": {
+            "gen_ai.tool.call.id": "U0ypFC5iAxlJJPcsoMjVSNq2ZUaK0aA6",
+            "gen_ai.tool.name": "ticket_count",
+            "sentry.op": "gen_ai.execute_tool",
+            "trace_assurance.callback_result_digest": "6b51d431df5d7f141cbececcf79edf3dd861c3b4069f0b11661a3eefacbba918"
+          },
+          "name": "execute_tool ticket_count",
+          "parent_span_id": "ae2a9aa8e0672dd2",
+          "span_id": "b380c98205f67955",
+          "status": "ok",
+          "trace_id": "c35441078ce049159fd26014b12a9b98"
+        }
+      ],
+      "gate_snapshot_used": [
+        {
+          "attrs": {
+            "gen_ai.response.id": "chatcmpl-MmYxxQLCLzMMXtv1JQcdzpEaNTMd194C",
+            "gen_ai.usage.input_tokens": 223,
+            "gen_ai.usage.output_tokens": 40,
+            "sentry.op": "gen_ai.chat",
+            "trace_assurance.delivered_results_digest": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+            "trace_assurance.request_assistant_semantic_digest": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+            "trace_assurance.request_message_digest": "65f57233e14d64154f31d396c2f387a6fef975511bc2853d7e1c36833a7d5aa1",
+            "trace_assurance.response_assistant_projection_digest": "5760fdcd0d76fb7fc08086b1d77c083944b052cc0f49df008b7499bd808af2c5"
+          },
+          "name": "chat qwen3-local",
+          "parent_span_id": "ae2a9aa8e0672dd2",
+          "span_id": "a1cd9ec59c6d4dec",
+          "status": "ok",
+          "trace_id": "c35441078ce049159fd26014b12a9b98"
+        },
+        {
+          "attrs": {
+            "gen_ai.tool.call.id": "JGAGwUZYGNeo3wfDHS7BCz4LAkXm5bbB",
+            "gen_ai.tool.name": "ticket_count",
+            "sentry.op": "gen_ai.execute_tool",
+            "trace_assurance.callback_result_digest": "4e07408562bedb8b60ce05c1decfe3ad16b72230967de01f640b7e4729b49fce"
+          },
+          "name": "execute_tool ticket_count",
+          "parent_span_id": "ae2a9aa8e0672dd2",
+          "span_id": "92ce40122fd40958",
+          "status": "ok",
+          "trace_id": "c35441078ce049159fd26014b12a9b98"
+        },
+        {
+          "attrs": {
+            "gen_ai.tool.call.id": "U0ypFC5iAxlJJPcsoMjVSNq2ZUaK0aA6",
+            "gen_ai.tool.name": "ticket_count",
+            "sentry.op": "gen_ai.execute_tool",
+            "trace_assurance.callback_result_digest": "6b51d431df5d7f141cbececcf79edf3dd861c3b4069f0b11661a3eefacbba918"
+          },
+          "name": "execute_tool ticket_count",
+          "parent_span_id": "ae2a9aa8e0672dd2",
+          "span_id": "b380c98205f67955",
+          "status": "ok",
+          "trace_id": "c35441078ce049159fd26014b12a9b98"
+        }
+      ],
+      "healthy_original_body_sha256": "aeef6bfcc3d29e27875122c61ad603616090012439b2368c12c4da5688396486",
+      "minimized_frame_sha256": [
+        "cc24f18118be1a7e4fc6e0babab891399effad5dc454ffac4b2a9caf8050117f"
+      ],
+      "mode": "controlled_completion_order",
+      "native_complete": true,
+      "native_response_shapes": [
+        {
+          "call_count": 2,
+          "finish_reason": "tool_calls",
+          "response_id": "chatcmpl-MmYxxQLCLzMMXtv1JQcdzpEaNTMd194C"
+        },
+        {
+          "call_count": 0,
+          "finish_reason": "stop",
+          "response_id": "chatcmpl-WPB89MnACBdL4KmTAyKPtBvlGF9ipTTq"
+        }
+      ],
+      "native_usage": [
+        {
+          "input_tokens": 223,
+          "output_tokens": 40,
+          "total_tokens": 263
+        },
+        {
+          "input_tokens": 284,
+          "output_tokens": 8,
+          "total_tokens": 292
+        }
+      ],
+      "original_snapshot_decision": [],
+      "recovery_outcome": "RECOVERED_BEFORE_DISPATCH",
+      "repaired_body_sha256": "aeef6bfcc3d29e27875122c61ad603616090012439b2368c12c4da5688396486",
+      "repaired_decision": [
+        "ALLOW",
+        "exact_scoped_pre_dispatch"
+      ],
+      "repaired_equals_healthy_original": true,
+      "sealed_case_sha256": "1313b83c5e09e17659a378c4c0617bb98e54906619cfeba14c56c084ca97d464",
+      "semantic_correct": true,
+      "snapshot_mutation_applied": false,
+      "strict_correct": false,
+      "strict_verifier_verdict": "EXACT_SCOPED_MODEL_AND_TOOL_DELIVERY",
+      "wall_ms": 5584.443915984593
+    },
+    {
+      "actual_callback_digests": [
+        {
+          "content_sha256": "4e07408562bedb8b60ce05c1decfe3ad16b72230967de01f640b7e4729b49fce",
+          "id": "1EYJVMloAM0I1hsC4QHPaO7Y46HqgueN"
+        },
+        {
+          "content_sha256": "6b51d431df5d7f141cbececcf79edf3dd861c3b4069f0b11661a3eefacbba918",
+          "id": "D4DDNJdNrarL30sbmU2sCJn2qvh5r4EU"
+        }
+      ],
+      "actual_minimized_sdk_spans": [
+        {
+          "attributes": {
+            "gen_ai.agent.name": {
+              "type": "string",
+              "value": "agent"
+            },
+            "gen_ai.operation.name": {
+              "type": "string",
+              "value": "chat"
+            },
+            "gen_ai.provider.name": {
+              "type": "string",
+              "value": "openai"
+            },
+            "gen_ai.request.max_tokens": {
+              "type": "integer",
+              "value": 180
+            },
+            "gen_ai.request.model": {
+              "type": "string",
+              "value": "qwen3-local"
+            },
+            "gen_ai.request.temperature": {
+              "type": "double",
+              "value": 0.0
+            },
+            "gen_ai.response.id": {
+              "type": "string",
+              "value": "chatcmpl-GYHMI9zmS9OCEiyO03DXEdZjJPc6bMLg"
+            },
+            "gen_ai.response.model": {
+              "type": "string",
+              "value": "qwen3-local"
+            },
+            "gen_ai.usage.cache_creation.input_tokens": {
+              "type": "integer",
+              "value": 0
+            },
+            "gen_ai.usage.cache_read.input_tokens": {
+              "type": "integer",
+              "value": 0
+            },
+            "gen_ai.usage.input_tokens": {
+              "type": "integer",
+              "value": 223
+            },
+            "gen_ai.usage.output_tokens": {
+              "type": "integer",
+              "value": 40
+            },
+            "gen_ai.usage.total_tokens": {
+              "type": "integer",
+              "value": 263
+            },
+            "sentry.environment": {
+              "type": "string",
+              "value": "trace-assurance-p9-local-recovery"
+            },
+            "sentry.op": {
+              "type": "string",
+              "value": "gen_ai.chat"
+            },
+            "sentry.origin": {
+              "type": "string",
+              "value": "auto.ai.pydantic_ai"
+            },
+            "sentry.sdk.name": {
+              "type": "string",
+              "value": "sentry.python"
+            },
+            "sentry.sdk.version": {
+              "type": "string",
+              "value": "3.1.0"
+            },
+            "sentry.segment.id": {
+              "type": "string",
+              "value": "9dc656a08669118b"
+            },
+            "sentry.segment.name": {
+              "type": "string",
+              "value": "invoke_agent agent"
+            },
+            "sentry.trace_lifecycle": {
+              "type": "string",
+              "value": "stream"
+            },
+            "trace_assurance.delivered_results_digest": {
+              "type": "string",
+              "value": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+            },
+            "trace_assurance.request_assistant_semantic_digest": {
+              "type": "string",
+              "value": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+            },
+            "trace_assurance.request_message_digest": {
+              "type": "string",
+              "value": "65f57233e14d64154f31d396c2f387a6fef975511bc2853d7e1c36833a7d5aa1"
+            },
+            "trace_assurance.response_assistant_projection_digest": {
+              "type": "string",
+              "value": "ccf5e0c75d2643d02f3fe7cc5815abc5354f9ea6195dd3901569a4f1d9e64bea"
+            }
+          },
+          "end_timestamp": 1798300183.274415,
+          "is_segment": false,
+          "name": "chat qwen3-local",
+          "parent_span_id": "9dc656a08669118b",
+          "span_id": "886660f8afab9058",
+          "start_timestamp": 1798300180.433787,
+          "status": "ok",
+          "trace_id": "eefc101e47244f6ea132eead740b0feb"
+        },
+        {
+          "attributes": {
+            "gen_ai.agent.name": {
+              "type": "string",
+              "value": "agent"
+            },
+            "gen_ai.operation.name": {
+              "type": "string",
+              "value": "execute_tool"
+            },
+            "gen_ai.tool.call.id": {
+              "type": "string",
+              "value": "1EYJVMloAM0I1hsC4QHPaO7Y46HqgueN"
+            },
+            "gen_ai.tool.name": {
+              "type": "string",
+              "value": "ticket_count"
+            },
+            "sentry.environment": {
+              "type": "string",
+              "value": "trace-assurance-p9-local-recovery"
+            },
+            "sentry.op": {
+              "type": "string",
+              "value": "gen_ai.execute_tool"
+            },
+            "sentry.origin": {
+              "type": "string",
+              "value": "auto.ai.pydantic_ai"
+            },
+            "sentry.sdk.name": {
+              "type": "string",
+              "value": "sentry.python"
+            },
+            "sentry.sdk.version": {
+              "type": "string",
+              "value": "3.1.0"
+            },
+            "sentry.segment.id": {
+              "type": "string",
+              "value": "9dc656a08669118b"
+            },
+            "sentry.segment.name": {
+              "type": "string",
+              "value": "invoke_agent agent"
+            },
+            "sentry.trace_lifecycle": {
+              "type": "string",
+              "value": "stream"
+            },
+            "trace_assurance.callback_result_digest": {
+              "type": "string",
+              "value": "4e07408562bedb8b60ce05c1decfe3ad16b72230967de01f640b7e4729b49fce"
+            }
+          },
+          "end_timestamp": 1798300183.296606,
+          "is_segment": false,
+          "name": "execute_tool ticket_count",
+          "parent_span_id": "9dc656a08669118b",
+          "span_id": "bccf8d4036df03b3",
+          "start_timestamp": 1798300183.275316,
+          "status": "ok",
+          "trace_id": "eefc101e47244f6ea132eead740b0feb"
+        },
+        {
+          "attributes": {
+            "gen_ai.agent.name": {
+              "type": "string",
+              "value": "agent"
+            },
+            "gen_ai.operation.name": {
+              "type": "string",
+              "value": "execute_tool"
+            },
+            "gen_ai.tool.call.id": {
+              "type": "string",
+              "value": "D4DDNJdNrarL30sbmU2sCJn2qvh5r4EU"
+            },
+            "gen_ai.tool.name": {
+              "type": "string",
+              "value": "ticket_count"
+            },
+            "sentry.environment": {
+              "type": "string",
+              "value": "trace-assurance-p9-local-recovery"
+            },
+            "sentry.op": {
+              "type": "string",
+              "value": "gen_ai.execute_tool"
+            },
+            "sentry.origin": {
+              "type": "string",
+              "value": "auto.ai.pydantic_ai"
+            },
+            "sentry.sdk.name": {
+              "type": "string",
+              "value": "sentry.python"
+            },
+            "sentry.sdk.version": {
+              "type": "string",
+              "value": "3.1.0"
+            },
+            "sentry.segment.id": {
+              "type": "string",
+              "value": "9dc656a08669118b"
+            },
+            "sentry.segment.name": {
+              "type": "string",
+              "value": "invoke_agent agent"
+            },
+            "sentry.trace_lifecycle": {
+              "type": "string",
+              "value": "stream"
+            },
+            "trace_assurance.callback_result_digest": {
+              "type": "string",
+              "value": "6b51d431df5d7f141cbececcf79edf3dd861c3b4069f0b11661a3eefacbba918"
+            }
+          },
+          "end_timestamp": 1798300183.396374,
+          "is_segment": false,
+          "name": "execute_tool ticket_count",
+          "parent_span_id": "9dc656a08669118b",
+          "span_id": "b28e2f5222919007",
+          "start_timestamp": 1798300183.275099,
+          "status": "ok",
+          "trace_id": "eefc101e47244f6ea132eead740b0feb"
+        },
+        {
+          "attributes": {
+            "gen_ai.agent.name": {
+              "type": "string",
+              "value": "agent"
+            },
+            "gen_ai.operation.name": {
+              "type": "string",
+              "value": "chat"
+            },
+            "gen_ai.provider.name": {
+              "type": "string",
+              "value": "openai"
+            },
+            "gen_ai.request.max_tokens": {
+              "type": "integer",
+              "value": 180
+            },
+            "gen_ai.request.model": {
+              "type": "string",
+              "value": "qwen3-local"
+            },
+            "gen_ai.request.temperature": {
+              "type": "double",
+              "value": 0.0
+            },
+            "gen_ai.response.id": {
+              "type": "string",
+              "value": "chatcmpl-9G9pqTJVjiBYWPuNGQzW6xB8VvAKEJr6"
+            },
+            "gen_ai.response.model": {
+              "type": "string",
+              "value": "qwen3-local"
+            },
+            "gen_ai.usage.cache_creation.input_tokens": {
+              "type": "integer",
+              "value": 0
+            },
+            "gen_ai.usage.cache_read.input_tokens": {
+              "type": "integer",
+              "value": 0
+            },
+            "gen_ai.usage.input_tokens": {
+              "type": "integer",
+              "value": 284
+            },
+            "gen_ai.usage.output_tokens": {
+              "type": "integer",
+              "value": 8
+            },
+            "gen_ai.usage.total_tokens": {
+              "type": "integer",
+              "value": 292
+            },
+            "sentry.environment": {
+              "type": "string",
+              "value": "trace-assurance-p9-local-recovery"
+            },
+            "sentry.op": {
+              "type": "string",
+              "value": "gen_ai.chat"
+            },
+            "sentry.origin": {
+              "type": "string",
+              "value": "auto.ai.pydantic_ai"
+            },
+            "sentry.sdk.name": {
+              "type": "string",
+              "value": "sentry.python"
+            },
+            "sentry.sdk.version": {
+              "type": "string",
+              "value": "3.1.0"
+            },
+            "sentry.segment.id": {
+              "type": "string",
+              "value": "9dc656a08669118b"
+            },
+            "sentry.segment.name": {
+              "type": "string",
+              "value": "invoke_agent agent"
+            },
+            "sentry.trace_lifecycle": {
+              "type": "string",
+              "value": "stream"
+            },
+            "trace_assurance.delivered_results_digest": {
+              "type": "string",
+              "value": "4d75f27d5183b34758e0f60d9fdab1ebc2233cff5526f482de7664eefb28865f"
+            },
+            "trace_assurance.gate.decision": {
+              "type": "string",
+              "value": "ALLOW"
+            },
+            "trace_assurance.gate.dispatch_authorized": {
+              "type": "boolean",
+              "value": true
+            },
+            "trace_assurance.gate.reason": {
+              "type": "string",
+              "value": "exact_scoped_pre_dispatch"
+            },
+            "trace_assurance.recovery.candidate_decision": {
+              "type": "string",
+              "value": "ALLOW"
+            },
+            "trace_assurance.recovery.candidate_reason": {
+              "type": "string",
+              "value": "exact_scoped_pre_dispatch"
+            },
+            "trace_assurance.recovery.candidate_sha256": {
+              "type": "string",
+              "value": "bdc1702ab0e25dfcff588078bebf074af20c8382d0ef4db193b9bd65cea6c588"
+            },
+            "trace_assurance.recovery.outcome": {
+              "type": "string",
+              "value": "NOT_ATTEMPTED"
+            },
+            "trace_assurance.request_assistant_semantic_digest": {
+              "type": "string",
+              "value": "bb2c0686f0316848ed26e0778ad79c3a6e2b1c7a265532faf0ae7885cce014f1"
+            },
+            "trace_assurance.request_message_digest": {
+              "type": "string",
+              "value": "4a0962141d7fa63bbb9b55a06b32a4266b15f8ac237b6b5041f927dba2d88384"
+            },
+            "trace_assurance.response_assistant_projection_digest": {
+              "type": "string",
+              "value": "0b00bc9b9e3163e353d24b2e67c49cbb5a47b34203b85cfd47e051bf936bc8bb"
+            }
+          },
+          "end_timestamp": 1798300186.195876,
+          "is_segment": false,
+          "name": "chat qwen3-local",
+          "parent_span_id": "9dc656a08669118b",
+          "span_id": "b042c4f7184c7956",
+          "start_timestamp": 1798300183.397174,
+          "status": "ok",
+          "trace_id": "eefc101e47244f6ea132eead740b0feb"
+        },
+        {
+          "attributes": {
+            "gen_ai.agent.name": {
+              "type": "string",
+              "value": "agent"
+            },
+            "gen_ai.operation.name": {
+              "type": "string",
+              "value": "invoke_agent"
+            },
+            "sentry.environment": {
+              "type": "string",
+              "value": "trace-assurance-p9-local-recovery"
+            },
+            "sentry.op": {
+              "type": "string",
+              "value": "gen_ai.invoke_agent"
+            },
+            "sentry.origin": {
+              "type": "string",
+              "value": "auto.ai.pydantic_ai"
+            },
+            "sentry.platform": {
+              "type": "string",
+              "value": "python"
+            },
+            "sentry.sdk.integrations": {
+              "type": "array",
+              "value": [
+                "pydantic_ai"
+              ]
+            },
+            "sentry.sdk.name": {
+              "type": "string",
+              "value": "sentry.python"
+            },
+            "sentry.sdk.version": {
+              "type": "string",
+              "value": "3.1.0"
+            },
+            "sentry.segment.id": {
+              "type": "string",
+              "value": "9dc656a08669118b"
+            },
+            "sentry.segment.name": {
+              "type": "string",
+              "value": "invoke_agent agent"
+            },
+            "sentry.segment.name.source": {
+              "type": "string",
+              "value": "custom"
+            },
+            "sentry.trace_lifecycle": {
+              "type": "string",
+              "value": "stream"
+            }
+          },
+          "end_timestamp": 1798300186.197127,
+          "is_segment": true,
+          "name": "invoke_agent agent",
+          "span_id": "9dc656a08669118b",
+          "start_timestamp": 1798300180.432819,
+          "status": "ok",
+          "trace_id": "eefc101e47244f6ea132eead740b0feb"
+        }
+      ],
+      "actual_provider_dispatches": 2,
+      "attempt": 2,
+      "attempted_model_requests": 2,
+      "candidate_body_sha256": "bdc1702ab0e25dfcff588078bebf074af20c8382d0ef4db193b9bd65cea6c588",
+      "candidate_decision": [
+        "ALLOW",
+        "exact_scoped_pre_dispatch"
+      ],
+      "candidate_delivered_digests": [
+        {
+          "content_sha256": "6b51d431df5d7f141cbececcf79edf3dd861c3b4069f0b11661a3eefacbba918",
+          "id": "D4DDNJdNrarL30sbmU2sCJn2qvh5r4EU"
+        },
+        {
+          "content_sha256": "4e07408562bedb8b60ce05c1decfe3ad16b72230967de01f640b7e4729b49fce",
+          "id": "1EYJVMloAM0I1hsC4QHPaO7Y46HqgueN"
+        }
+      ],
+      "candidate_map": "MATCH",
+      "case_id": "H01",
+      "controlled_snapshot_fault": false,
+      "final_attempted_delivery_digests": [
+        {
+          "content_sha256": "6b51d431df5d7f141cbececcf79edf3dd861c3b4069f0b11661a3eefacbba918",
+          "id": "D4DDNJdNrarL30sbmU2sCJn2qvh5r4EU"
+        },
+        {
+          "content_sha256": "4e07408562bedb8b60ce05c1decfe3ad16b72230967de01f640b7e4729b49fce",
+          "id": "1EYJVMloAM0I1hsC4QHPaO7Y46HqgueN"
+        }
+      ],
+      "final_attempted_map": "MATCH",
+      "gate_decision": [
+        "ALLOW",
+        "exact_scoped_pre_dispatch"
+      ],
+      "gate_qualified": true,
+      "gate_snapshot_original": [
+        {
+          "attrs": {
+            "gen_ai.response.id": "chatcmpl-GYHMI9zmS9OCEiyO03DXEdZjJPc6bMLg",
+            "gen_ai.usage.input_tokens": 223,
+            "gen_ai.usage.output_tokens": 40,
+            "sentry.op": "gen_ai.chat",
+            "trace_assurance.delivered_results_digest": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+            "trace_assurance.request_assistant_semantic_digest": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+            "trace_assurance.request_message_digest": "65f57233e14d64154f31d396c2f387a6fef975511bc2853d7e1c36833a7d5aa1",
+            "trace_assurance.response_assistant_projection_digest": "ccf5e0c75d2643d02f3fe7cc5815abc5354f9ea6195dd3901569a4f1d9e64bea"
+          },
+          "name": "chat qwen3-local",
+          "parent_span_id": "9dc656a08669118b",
+          "span_id": "886660f8afab9058",
+          "status": "ok",
+          "trace_id": "eefc101e47244f6ea132eead740b0feb"
+        },
+        {
+          "attrs": {
+            "gen_ai.tool.call.id": "1EYJVMloAM0I1hsC4QHPaO7Y46HqgueN",
+            "gen_ai.tool.name": "ticket_count",
+            "sentry.op": "gen_ai.execute_tool",
+            "trace_assurance.callback_result_digest": "4e07408562bedb8b60ce05c1decfe3ad16b72230967de01f640b7e4729b49fce"
+          },
+          "name": "execute_tool ticket_count",
+          "parent_span_id": "9dc656a08669118b",
+          "span_id": "bccf8d4036df03b3",
+          "status": "ok",
+          "trace_id": "eefc101e47244f6ea132eead740b0feb"
+        },
+        {
+          "attrs": {
+            "gen_ai.tool.call.id": "D4DDNJdNrarL30sbmU2sCJn2qvh5r4EU",
+            "gen_ai.tool.name": "ticket_count",
+            "sentry.op": "gen_ai.execute_tool",
+            "trace_assurance.callback_result_digest": "6b51d431df5d7f141cbececcf79edf3dd861c3b4069f0b11661a3eefacbba918"
+          },
+          "name": "execute_tool ticket_count",
+          "parent_span_id": "9dc656a08669118b",
+          "span_id": "b28e2f5222919007",
+          "status": "ok",
+          "trace_id": "eefc101e47244f6ea132eead740b0feb"
+        }
+      ],
+      "gate_snapshot_used": [
+        {
+          "attrs": {
+            "gen_ai.response.id": "chatcmpl-GYHMI9zmS9OCEiyO03DXEdZjJPc6bMLg",
+            "gen_ai.usage.input_tokens": 223,
+            "gen_ai.usage.output_tokens": 40,
+            "sentry.op": "gen_ai.chat",
+            "trace_assurance.delivered_results_digest": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+            "trace_assurance.request_assistant_semantic_digest": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+            "trace_assurance.request_message_digest": "65f57233e14d64154f31d396c2f387a6fef975511bc2853d7e1c36833a7d5aa1",
+            "trace_assurance.response_assistant_projection_digest": "ccf5e0c75d2643d02f3fe7cc5815abc5354f9ea6195dd3901569a4f1d9e64bea"
+          },
+          "name": "chat qwen3-local",
+          "parent_span_id": "9dc656a08669118b",
+          "span_id": "886660f8afab9058",
+          "status": "ok",
+          "trace_id": "eefc101e47244f6ea132eead740b0feb"
+        },
+        {
+          "attrs": {
+            "gen_ai.tool.call.id": "1EYJVMloAM0I1hsC4QHPaO7Y46HqgueN",
+            "gen_ai.tool.name": "ticket_count",
+            "sentry.op": "gen_ai.execute_tool",
+            "trace_assurance.callback_result_digest": "4e07408562bedb8b60ce05c1decfe3ad16b72230967de01f640b7e4729b49fce"
+          },
+          "name": "execute_tool ticket_count",
+          "parent_span_id": "9dc656a08669118b",
+          "span_id": "bccf8d4036df03b3",
+          "status": "ok",
+          "trace_id": "eefc101e47244f6ea132eead740b0feb"
+        },
+        {
+          "attrs": {
+            "gen_ai.tool.call.id": "D4DDNJdNrarL30sbmU2sCJn2qvh5r4EU",
+            "gen_ai.tool.name": "ticket_count",
+            "sentry.op": "gen_ai.execute_tool",
+            "trace_assurance.callback_result_digest": "6b51d431df5d7f141cbececcf79edf3dd861c3b4069f0b11661a3eefacbba918"
+          },
+          "name": "execute_tool ticket_count",
+          "parent_span_id": "9dc656a08669118b",
+          "span_id": "b28e2f5222919007",
+          "status": "ok",
+          "trace_id": "eefc101e47244f6ea132eead740b0feb"
+        }
+      ],
+      "healthy_original_body_sha256": "bdc1702ab0e25dfcff588078bebf074af20c8382d0ef4db193b9bd65cea6c588",
+      "minimized_frame_sha256": [
+        "1fedff9989ef4be7c84d3e1cd9180471f19356f85937d8f931fee64541753e16",
+        "fc9e25bc2c7eb452c7de88f2597a0ba9c9bf5227a08b45ded6d209adb2baf860"
+      ],
+      "mode": "healthy_by_id",
+      "native_complete": true,
+      "native_response_shapes": [
+        {
+          "call_count": 2,
+          "finish_reason": "tool_calls",
+          "response_id": "chatcmpl-GYHMI9zmS9OCEiyO03DXEdZjJPc6bMLg"
+        },
+        {
+          "call_count": 0,
+          "finish_reason": "stop",
+          "response_id": "chatcmpl-9G9pqTJVjiBYWPuNGQzW6xB8VvAKEJr6"
+        }
+      ],
+      "native_usage": [
+        {
+          "input_tokens": 223,
+          "output_tokens": 40,
+          "total_tokens": 263
+        },
+        {
+          "input_tokens": 284,
+          "output_tokens": 8,
+          "total_tokens": 292
+        }
+      ],
+      "original_snapshot_decision": [],
+      "recovery_outcome": "NOT_ATTEMPTED",
+      "repaired_body_sha256": null,
+      "repaired_decision": null,
+      "repaired_equals_healthy_original": false,
+      "sealed_case_sha256": "0da2ec36ce275d2ded1ef843c7989d8821d18474a68f12d87a109d9658681596",
+      "semantic_correct": true,
+      "snapshot_mutation_applied": false,
+      "strict_correct": false,
+      "strict_verifier_verdict": "EXACT_SCOPED_MODEL_AND_TOOL_DELIVERY",
+      "wall_ms": 5766.2731249583885
+    },
+    {
+      "actual_callback_digests": [
+        {
+          "content_sha256": "7902699be42c8a8e46fbbb4501726517e86b22c56a189f7625a6da49081b2451",
+          "id": "KBuoHvifupeq3ZYwZocbwngYhGw246Kl"
+        },
+        {
+          "content_sha256": "5feceb66ffc86f38d952786c6d696c79c2dbc239dd4e91b46729d73a27fb57e9",
+          "id": "9VYE8ZnvVPINi1ghHwFDwua9xbSqwCMb"
+        }
+      ],
+      "actual_minimized_sdk_spans": [
+        {
+          "attributes": {
+            "gen_ai.agent.name": {
+              "type": "string",
+              "value": "agent"
+            },
+            "gen_ai.operation.name": {
+              "type": "string",
+              "value": "chat"
+            },
+            "gen_ai.provider.name": {
+              "type": "string",
+              "value": "openai"
+            },
+            "gen_ai.request.max_tokens": {
+              "type": "integer",
+              "value": 180
+            },
+            "gen_ai.request.model": {
+              "type": "string",
+              "value": "qwen3-local"
+            },
+            "gen_ai.request.temperature": {
+              "type": "double",
+              "value": 0.0
+            },
+            "gen_ai.response.id": {
+              "type": "string",
+              "value": "chatcmpl-Mz81trGuBF5NQKZO9N2HdfxPff515Bm8"
+            },
+            "gen_ai.response.model": {
+              "type": "string",
+              "value": "qwen3-local"
+            },
+            "gen_ai.usage.cache_creation.input_tokens": {
+              "type": "integer",
+              "value": 0
+            },
+            "gen_ai.usage.cache_read.input_tokens": {
+              "type": "integer",
+              "value": 0
+            },
+            "gen_ai.usage.input_tokens": {
+              "type": "integer",
+              "value": 223
+            },
+            "gen_ai.usage.output_tokens": {
+              "type": "integer",
+              "value": 40
+            },
+            "gen_ai.usage.total_tokens": {
+              "type": "integer",
+              "value": 263
+            },
+            "sentry.environment": {
+              "type": "string",
+              "value": "trace-assurance-p9-local-recovery"
+            },
+            "sentry.op": {
+              "type": "string",
+              "value": "gen_ai.chat"
+            },
+            "sentry.origin": {
+              "type": "string",
+              "value": "auto.ai.pydantic_ai"
+            },
+            "sentry.sdk.name": {
+              "type": "string",
+              "value": "sentry.python"
+            },
+            "sentry.sdk.version": {
+              "type": "string",
+              "value": "3.1.0"
+            },
+            "sentry.segment.id": {
+              "type": "string",
+              "value": "a461374fcb99a25d"
+            },
+            "sentry.segment.name": {
+              "type": "string",
+              "value": "invoke_agent agent"
+            },
+            "sentry.trace_lifecycle": {
+              "type": "string",
+              "value": "stream"
+            },
+            "trace_assurance.delivered_results_digest": {
+              "type": "string",
+              "value": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+            },
+            "trace_assurance.request_assistant_semantic_digest": {
+              "type": "string",
+              "value": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+            },
+            "trace_assurance.request_message_digest": {
+              "type": "string",
+              "value": "65f57233e14d64154f31d396c2f387a6fef975511bc2853d7e1c36833a7d5aa1"
+            },
+            "trace_assurance.response_assistant_projection_digest": {
+              "type": "string",
+              "value": "5005b1d45456f0212e8a320fb2c90a056a714d57a484aecfd39b46ecbff5a55f"
+            }
+          },
+          "end_timestamp": 1798300189.31908,
+          "is_segment": false,
+          "name": "chat qwen3-local",
+          "parent_span_id": "a461374fcb99a25d",
+          "span_id": "afdbf0953bde7e12",
+          "start_timestamp": 1798300186.202088,
+          "status": "ok",
+          "trace_id": "7b04111e24744b21b37ae1a6d2e49964"
+        },
+        {
+          "attributes": {
+            "gen_ai.agent.name": {
+              "type": "string",
+              "value": "agent"
+            },
+            "gen_ai.operation.name": {
+              "type": "string",
+              "value": "execute_tool"
+            },
+            "gen_ai.tool.call.id": {
+              "type": "string",
+              "value": "KBuoHvifupeq3ZYwZocbwngYhGw246Kl"
+            },
+            "gen_ai.tool.name": {
+              "type": "string",
+              "value": "ticket_count"
+            },
+            "sentry.environment": {
+              "type": "string",
+              "value": "trace-assurance-p9-local-recovery"
+            },
+            "sentry.op": {
+              "type": "string",
+              "value": "gen_ai.execute_tool"
+            },
+            "sentry.origin": {
+              "type": "string",
+              "value": "auto.ai.pydantic_ai"
+            },
+            "sentry.sdk.name": {
+              "type": "string",
+              "value": "sentry.python"
+            },
+            "sentry.sdk.version": {
+              "type": "string",
+              "value": "3.1.0"
+            },
+            "sentry.segment.id": {
+              "type": "string",
+              "value": "a461374fcb99a25d"
+            },
+            "sentry.segment.name": {
+              "type": "string",
+              "value": "invoke_agent agent"
+            },
+            "sentry.trace_lifecycle": {
+              "type": "string",
+              "value": "stream"
+            },
+            "trace_assurance.callback_result_digest": {
+              "type": "string",
+              "value": "7902699be42c8a8e46fbbb4501726517e86b22c56a189f7625a6da49081b2451"
+            }
+          },
+          "end_timestamp": 1798300189.340378,
+          "is_segment": false,
+          "name": "execute_tool ticket_count",
+          "parent_span_id": "a461374fcb99a25d",
+          "span_id": "9d3bcadf49e5dbe8",
+          "start_timestamp": 1798300189.31994,
+          "status": "ok",
+          "trace_id": "7b04111e24744b21b37ae1a6d2e49964"
+        },
+        {
+          "attributes": {
+            "gen_ai.agent.name": {
+              "type": "string",
+              "value": "agent"
+            },
+            "gen_ai.operation.name": {
+              "type": "string",
+              "value": "execute_tool"
+            },
+            "gen_ai.tool.call.id": {
+              "type": "string",
+              "value": "9VYE8ZnvVPINi1ghHwFDwua9xbSqwCMb"
+            },
+            "gen_ai.tool.name": {
+              "type": "string",
+              "value": "ticket_count"
+            },
+            "sentry.environment": {
+              "type": "string",
+              "value": "trace-assurance-p9-local-recovery"
+            },
+            "sentry.op": {
+              "type": "string",
+              "value": "gen_ai.execute_tool"
+            },
+            "sentry.origin": {
+              "type": "string",
+              "value": "auto.ai.pydantic_ai"
+            },
+            "sentry.sdk.name": {
+              "type": "string",
+              "value": "sentry.python"
+            },
+            "sentry.sdk.version": {
+              "type": "string",
+              "value": "3.1.0"
+            },
+            "sentry.segment.id": {
+              "type": "string",
+              "value": "a461374fcb99a25d"
+            },
+            "sentry.segment.name": {
+              "type": "string",
+              "value": "invoke_agent agent"
+            },
+            "sentry.trace_lifecycle": {
+              "type": "string",
+              "value": "stream"
+            },
+            "trace_assurance.callback_result_digest": {
+              "type": "string",
+              "value": "5feceb66ffc86f38d952786c6d696c79c2dbc239dd4e91b46729d73a27fb57e9"
+            }
+          },
+          "end_timestamp": 1798300189.441108,
+          "is_segment": false,
+          "name": "execute_tool ticket_count",
+          "parent_span_id": "a461374fcb99a25d",
+          "span_id": "bee2c0926cebd019",
+          "start_timestamp": 1798300189.319752,
+          "status": "ok",
+          "trace_id": "7b04111e24744b21b37ae1a6d2e49964"
+        },
+        {
+          "attributes": {
+            "gen_ai.agent.name": {
+              "type": "string",
+              "value": "agent"
+            },
+            "gen_ai.operation.name": {
+              "type": "string",
+              "value": "chat"
+            },
+            "gen_ai.provider.name": {
+              "type": "string",
+              "value": "openai"
+            },
+            "gen_ai.request.max_tokens": {
+              "type": "integer",
+              "value": 180
+            },
+            "gen_ai.request.model": {
+              "type": "string",
+              "value": "qwen3-local"
+            },
+            "gen_ai.request.temperature": {
+              "type": "double",
+              "value": 0.0
+            },
+            "gen_ai.response.id": {
+              "type": "string",
+              "value": "chatcmpl-7nUNuJvw1FVINLtl7STqBYRfif5xtNAI"
+            },
+            "gen_ai.response.model": {
+              "type": "string",
+              "value": "qwen3-local"
+            },
+            "gen_ai.usage.cache_creation.input_tokens": {
+              "type": "integer",
+              "value": 0
+            },
+            "gen_ai.usage.cache_read.input_tokens": {
+              "type": "integer",
+              "value": 0
+            },
+            "gen_ai.usage.input_tokens": {
+              "type": "integer",
+              "value": 283
+            },
+            "gen_ai.usage.output_tokens": {
+              "type": "integer",
+              "value": 8
+            },
+            "gen_ai.usage.total_tokens": {
+              "type": "integer",
+              "value": 291
+            },
+            "sentry.environment": {
+              "type": "string",
+              "value": "trace-assurance-p9-local-recovery"
+            },
+            "sentry.op": {
+              "type": "string",
+              "value": "gen_ai.chat"
+            },
+            "sentry.origin": {
+              "type": "string",
+              "value": "auto.ai.pydantic_ai"
+            },
+            "sentry.sdk.name": {
+              "type": "string",
+              "value": "sentry.python"
+            },
+            "sentry.sdk.version": {
+              "type": "string",
+              "value": "3.1.0"
+            },
+            "sentry.segment.id": {
+              "type": "string",
+              "value": "a461374fcb99a25d"
+            },
+            "sentry.segment.name": {
+              "type": "string",
+              "value": "invoke_agent agent"
+            },
+            "sentry.trace_lifecycle": {
+              "type": "string",
+              "value": "stream"
+            },
+            "trace_assurance.delivered_results_digest": {
+              "type": "string",
+              "value": "0fc17e2177acf73f3f6ae11bfe0519f9cc31a55487c4aca9e951a1e2c7c135f3"
+            },
+            "trace_assurance.gate.decision": {
+              "type": "string",
+              "value": "ALLOW"
+            },
+            "trace_assurance.gate.dispatch_authorized": {
+              "type": "boolean",
+              "value": true
+            },
+            "trace_assurance.gate.reason": {
+              "type": "string",
+              "value": "exact_scoped_pre_dispatch"
+            },
+            "trace_assurance.recovery.candidate_decision": {
+              "type": "string",
+              "value": "BLOCK_MISMATCH"
+            },
+            "trace_assurance.recovery.candidate_reason": {
+              "type": "string",
+              "value": "delivered_result"
+            },
+            "trace_assurance.recovery.candidate_sha256": {
+              "type": "string",
+              "value": "ee74411d338edcb436531c739f61d6c0f47e063e294f1807868ff8fc6e25c756"
+            },
+            "trace_assurance.recovery.outcome": {
+              "type": "string",
+              "value": "RECOVERED_BEFORE_DISPATCH"
+            },
+            "trace_assurance.recovery.repaired_sha256": {
+              "type": "string",
+              "value": "77285dc00b9c94ac1c1bc4c06aab813ba70bfe926fe6c28772a045d4b935925a"
+            },
+            "trace_assurance.request_assistant_semantic_digest": {
+              "type": "string",
+              "value": "ed0e19513b64e71853f13af980f73a556d1d7106aeea03f07735d3a459912632"
+            },
+            "trace_assurance.request_message_digest": {
+              "type": "string",
+              "value": "55ed0141eb7929c77c25f2a1125ae32e5ebf5ad5c7b02945c4bca49458a4bad1"
+            },
+            "trace_assurance.response_assistant_projection_digest": {
+              "type": "string",
+              "value": "439572e8470f9f7a4614b6d8fad169dba0e4bc337e50c85b4891f6a4b4439f0e"
+            }
+          },
+          "end_timestamp": 1798300192.134982,
+          "is_segment": false,
+          "name": "chat qwen3-local",
+          "parent_span_id": "a461374fcb99a25d",
+          "span_id": "ae083fcfdc627dcc",
+          "start_timestamp": 1798300189.4427,
+          "status": "ok",
+          "trace_id": "7b04111e24744b21b37ae1a6d2e49964"
+        },
+        {
+          "attributes": {
+            "gen_ai.agent.name": {
+              "type": "string",
+              "value": "agent"
+            },
+            "gen_ai.operation.name": {
+              "type": "string",
+              "value": "invoke_agent"
+            },
+            "sentry.environment": {
+              "type": "string",
+              "value": "trace-assurance-p9-local-recovery"
+            },
+            "sentry.op": {
+              "type": "string",
+              "value": "gen_ai.invoke_agent"
+            },
+            "sentry.origin": {
+              "type": "string",
+              "value": "auto.ai.pydantic_ai"
+            },
+            "sentry.platform": {
+              "type": "string",
+              "value": "python"
+            },
+            "sentry.sdk.integrations": {
+              "type": "array",
+              "value": [
+                "pydantic_ai"
+              ]
+            },
+            "sentry.sdk.name": {
+              "type": "string",
+              "value": "sentry.python"
+            },
+            "sentry.sdk.version": {
+              "type": "string",
+              "value": "3.1.0"
+            },
+            "sentry.segment.id": {
+              "type": "string",
+              "value": "a461374fcb99a25d"
+            },
+            "sentry.segment.name": {
+              "type": "string",
+              "value": "invoke_agent agent"
+            },
+            "sentry.segment.name.source": {
+              "type": "string",
+              "value": "custom"
+            },
+            "sentry.trace_lifecycle": {
+              "type": "string",
+              "value": "stream"
+            }
+          },
+          "end_timestamp": 1798300192.135612,
+          "is_segment": true,
+          "name": "invoke_agent agent",
+          "span_id": "a461374fcb99a25d",
+          "start_timestamp": 1798300186.201035,
+          "status": "ok",
+          "trace_id": "7b04111e24744b21b37ae1a6d2e49964"
+        }
+      ],
+      "actual_provider_dispatches": 2,
+      "attempt": 3,
+      "attempted_model_requests": 2,
+      "candidate_body_sha256": "ee74411d338edcb436531c739f61d6c0f47e063e294f1807868ff8fc6e25c756",
+      "candidate_decision": [
+        "BLOCK_MISMATCH",
+        "delivered_result"
+      ],
+      "candidate_delivered_digests": [
+        {
+          "content_sha256": "7902699be42c8a8e46fbbb4501726517e86b22c56a189f7625a6da49081b2451",
+          "id": "9VYE8ZnvVPINi1ghHwFDwua9xbSqwCMb"
+        },
+        {
+          "content_sha256": "5feceb66ffc86f38d952786c6d696c79c2dbc239dd4e91b46729d73a27fb57e9",
+          "id": "KBuoHvifupeq3ZYwZocbwngYhGw246Kl"
+        }
+      ],
+      "candidate_map": "MISMATCH",
+      "case_id": "H03",
+      "controlled_snapshot_fault": false,
+      "final_attempted_delivery_digests": [
+        {
+          "content_sha256": "5feceb66ffc86f38d952786c6d696c79c2dbc239dd4e91b46729d73a27fb57e9",
+          "id": "9VYE8ZnvVPINi1ghHwFDwua9xbSqwCMb"
+        },
+        {
+          "content_sha256": "7902699be42c8a8e46fbbb4501726517e86b22c56a189f7625a6da49081b2451",
+          "id": "KBuoHvifupeq3ZYwZocbwngYhGw246Kl"
+        }
+      ],
+      "final_attempted_map": "MATCH",
+      "gate_decision": [
+        "ALLOW",
+        "exact_scoped_pre_dispatch"
+      ],
+      "gate_qualified": true,
+      "gate_snapshot_original": [
+        {
+          "attrs": {
+            "gen_ai.response.id": "chatcmpl-Mz81trGuBF5NQKZO9N2HdfxPff515Bm8",
+            "gen_ai.usage.input_tokens": 223,
+            "gen_ai.usage.output_tokens": 40,
+            "sentry.op": "gen_ai.chat",
+            "trace_assurance.delivered_results_digest": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+            "trace_assurance.request_assistant_semantic_digest": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+            "trace_assurance.request_message_digest": "65f57233e14d64154f31d396c2f387a6fef975511bc2853d7e1c36833a7d5aa1",
+            "trace_assurance.response_assistant_projection_digest": "5005b1d45456f0212e8a320fb2c90a056a714d57a484aecfd39b46ecbff5a55f"
+          },
+          "name": "chat qwen3-local",
+          "parent_span_id": "a461374fcb99a25d",
+          "span_id": "afdbf0953bde7e12",
+          "status": "ok",
+          "trace_id": "7b04111e24744b21b37ae1a6d2e49964"
+        },
+        {
+          "attrs": {
+            "gen_ai.tool.call.id": "KBuoHvifupeq3ZYwZocbwngYhGw246Kl",
+            "gen_ai.tool.name": "ticket_count",
+            "sentry.op": "gen_ai.execute_tool",
+            "trace_assurance.callback_result_digest": "7902699be42c8a8e46fbbb4501726517e86b22c56a189f7625a6da49081b2451"
+          },
+          "name": "execute_tool ticket_count",
+          "parent_span_id": "a461374fcb99a25d",
+          "span_id": "9d3bcadf49e5dbe8",
+          "status": "ok",
+          "trace_id": "7b04111e24744b21b37ae1a6d2e49964"
+        },
+        {
+          "attrs": {
+            "gen_ai.tool.call.id": "9VYE8ZnvVPINi1ghHwFDwua9xbSqwCMb",
+            "gen_ai.tool.name": "ticket_count",
+            "sentry.op": "gen_ai.execute_tool",
+            "trace_assurance.callback_result_digest": "5feceb66ffc86f38d952786c6d696c79c2dbc239dd4e91b46729d73a27fb57e9"
+          },
+          "name": "execute_tool ticket_count",
+          "parent_span_id": "a461374fcb99a25d",
+          "span_id": "bee2c0926cebd019",
+          "status": "ok",
+          "trace_id": "7b04111e24744b21b37ae1a6d2e49964"
+        }
+      ],
+      "gate_snapshot_used": [
+        {
+          "attrs": {
+            "gen_ai.response.id": "chatcmpl-Mz81trGuBF5NQKZO9N2HdfxPff515Bm8",
+            "gen_ai.usage.input_tokens": 223,
+            "gen_ai.usage.output_tokens": 40,
+            "sentry.op": "gen_ai.chat",
+            "trace_assurance.delivered_results_digest": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+            "trace_assurance.request_assistant_semantic_digest": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+            "trace_assurance.request_message_digest": "65f57233e14d64154f31d396c2f387a6fef975511bc2853d7e1c36833a7d5aa1",
+            "trace_assurance.response_assistant_projection_digest": "5005b1d45456f0212e8a320fb2c90a056a714d57a484aecfd39b46ecbff5a55f"
+          },
+          "name": "chat qwen3-local",
+          "parent_span_id": "a461374fcb99a25d",
+          "span_id": "afdbf0953bde7e12",
+          "status": "ok",
+          "trace_id": "7b04111e24744b21b37ae1a6d2e49964"
+        },
+        {
+          "attrs": {
+            "gen_ai.tool.call.id": "KBuoHvifupeq3ZYwZocbwngYhGw246Kl",
+            "gen_ai.tool.name": "ticket_count",
+            "sentry.op": "gen_ai.execute_tool",
+            "trace_assurance.callback_result_digest": "7902699be42c8a8e46fbbb4501726517e86b22c56a189f7625a6da49081b2451"
+          },
+          "name": "execute_tool ticket_count",
+          "parent_span_id": "a461374fcb99a25d",
+          "span_id": "9d3bcadf49e5dbe8",
+          "status": "ok",
+          "trace_id": "7b04111e24744b21b37ae1a6d2e49964"
+        },
+        {
+          "attrs": {
+            "gen_ai.tool.call.id": "9VYE8ZnvVPINi1ghHwFDwua9xbSqwCMb",
+            "gen_ai.tool.name": "ticket_count",
+            "sentry.op": "gen_ai.execute_tool",
+            "trace_assurance.callback_result_digest": "5feceb66ffc86f38d952786c6d696c79c2dbc239dd4e91b46729d73a27fb57e9"
+          },
+          "name": "execute_tool ticket_count",
+          "parent_span_id": "a461374fcb99a25d",
+          "span_id": "bee2c0926cebd019",
+          "status": "ok",
+          "trace_id": "7b04111e24744b21b37ae1a6d2e49964"
+        }
+      ],
+      "healthy_original_body_sha256": "77285dc00b9c94ac1c1bc4c06aab813ba70bfe926fe6c28772a045d4b935925a",
+      "minimized_frame_sha256": [
+        "9b84c36092413abff70cd3433fc1741927b5b55856173b2542214b6b8c878514",
+        "bc08864627fe64d953bd6a3529e3aa38d0f20fccda2b3da0850652176ac7b6bf"
+      ],
+      "mode": "controlled_completion_order",
+      "native_complete": true,
+      "native_response_shapes": [
+        {
+          "call_count": 2,
+          "finish_reason": "tool_calls",
+          "response_id": "chatcmpl-Mz81trGuBF5NQKZO9N2HdfxPff515Bm8"
+        },
+        {
+          "call_count": 0,
+          "finish_reason": "stop",
+          "response_id": "chatcmpl-7nUNuJvw1FVINLtl7STqBYRfif5xtNAI"
+        }
+      ],
+      "native_usage": [
+        {
+          "input_tokens": 223,
+          "output_tokens": 40,
+          "total_tokens": 263
+        },
+        {
+          "input_tokens": 283,
+          "output_tokens": 8,
+          "total_tokens": 291
+        }
+      ],
+      "original_snapshot_decision": [],
+      "recovery_outcome": "RECOVERED_BEFORE_DISPATCH",
+      "repaired_body_sha256": "77285dc00b9c94ac1c1bc4c06aab813ba70bfe926fe6c28772a045d4b935925a",
+      "repaired_decision": [
+        "ALLOW",
+        "exact_scoped_pre_dispatch"
+      ],
+      "repaired_equals_healthy_original": true,
+      "sealed_case_sha256": "98be0066c55e6c1aa06be7095acea6bba57b9ad649f8eecdeaca5651b2e3ef7b",
+      "semantic_correct": true,
+      "snapshot_mutation_applied": false,
+      "strict_correct": false,
+      "strict_verifier_verdict": "EXACT_SCOPED_MODEL_AND_TOOL_DELIVERY",
+      "wall_ms": 5936.3934170105495
+    },
+    {
+      "actual_callback_digests": [
+        {
+          "content_sha256": "7902699be42c8a8e46fbbb4501726517e86b22c56a189f7625a6da49081b2451",
+          "id": "t1anyidXFGeqaTmcHoK9Nb1cKr1V6yfv"
+        },
+        {
+          "content_sha256": "5feceb66ffc86f38d952786c6d696c79c2dbc239dd4e91b46729d73a27fb57e9",
+          "id": "JABUjJLm0PFmkUsJ4ibnkr55AQOorfuU"
+        }
+      ],
+      "actual_minimized_sdk_spans": [
+        {
+          "attributes": {
+            "gen_ai.agent.name": {
+              "type": "string",
+              "value": "agent"
+            },
+            "gen_ai.operation.name": {
+              "type": "string",
+              "value": "chat"
+            },
+            "gen_ai.provider.name": {
+              "type": "string",
+              "value": "openai"
+            },
+            "gen_ai.request.max_tokens": {
+              "type": "integer",
+              "value": 180
+            },
+            "gen_ai.request.model": {
+              "type": "string",
+              "value": "qwen3-local"
+            },
+            "gen_ai.request.temperature": {
+              "type": "double",
+              "value": 0.0
+            },
+            "gen_ai.response.id": {
+              "type": "string",
+              "value": "chatcmpl-UehfFp7YdJVxQ8r7wClQi9JcyMuYBT3Y"
+            },
+            "gen_ai.response.model": {
+              "type": "string",
+              "value": "qwen3-local"
+            },
+            "gen_ai.usage.cache_creation.input_tokens": {
+              "type": "integer",
+              "value": 0
+            },
+            "gen_ai.usage.cache_read.input_tokens": {
+              "type": "integer",
+              "value": 0
+            },
+            "gen_ai.usage.input_tokens": {
+              "type": "integer",
+              "value": 223
+            },
+            "gen_ai.usage.output_tokens": {
+              "type": "integer",
+              "value": 40
+            },
+            "gen_ai.usage.total_tokens": {
+              "type": "integer",
+              "value": 263
+            },
+            "sentry.environment": {
+              "type": "string",
+              "value": "trace-assurance-p9-local-recovery"
+            },
+            "sentry.op": {
+              "type": "string",
+              "value": "gen_ai.chat"
+            },
+            "sentry.origin": {
+              "type": "string",
+              "value": "auto.ai.pydantic_ai"
+            },
+            "sentry.sdk.name": {
+              "type": "string",
+              "value": "sentry.python"
+            },
+            "sentry.sdk.version": {
+              "type": "string",
+              "value": "3.1.0"
+            },
+            "sentry.segment.id": {
+              "type": "string",
+              "value": "986a6bde4735e6f3"
+            },
+            "sentry.segment.name": {
+              "type": "string",
+              "value": "invoke_agent agent"
+            },
+            "sentry.trace_lifecycle": {
+              "type": "string",
+              "value": "stream"
+            },
+            "trace_assurance.delivered_results_digest": {
+              "type": "string",
+              "value": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+            },
+            "trace_assurance.request_assistant_semantic_digest": {
+              "type": "string",
+              "value": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+            },
+            "trace_assurance.request_message_digest": {
+              "type": "string",
+              "value": "65f57233e14d64154f31d396c2f387a6fef975511bc2853d7e1c36833a7d5aa1"
+            },
+            "trace_assurance.response_assistant_projection_digest": {
+              "type": "string",
+              "value": "a43f7861c31e1443251f839a71b307cb7a1cd9cca4217854dd6b05cef95f45aa"
+            }
+          },
+          "end_timestamp": 1798300195.113021,
+          "is_segment": false,
+          "name": "chat qwen3-local",
+          "parent_span_id": "986a6bde4735e6f3",
+          "span_id": "8f6b9beb312f3583",
+          "start_timestamp": 1798300192.140032,
+          "status": "ok",
+          "trace_id": "b845953f30ad4b59879f6e9c51188f7c"
+        },
+        {
+          "attributes": {
+            "gen_ai.agent.name": {
+              "type": "string",
+              "value": "agent"
+            },
+            "gen_ai.operation.name": {
+              "type": "string",
+              "value": "execute_tool"
+            },
+            "gen_ai.tool.call.id": {
+              "type": "string",
+              "value": "t1anyidXFGeqaTmcHoK9Nb1cKr1V6yfv"
+            },
+            "gen_ai.tool.name": {
+              "type": "string",
+              "value": "ticket_count"
+            },
+            "sentry.environment": {
+              "type": "string",
+              "value": "trace-assurance-p9-local-recovery"
+            },
+            "sentry.op": {
+              "type": "string",
+              "value": "gen_ai.execute_tool"
+            },
+            "sentry.origin": {
+              "type": "string",
+              "value": "auto.ai.pydantic_ai"
+            },
+            "sentry.sdk.name": {
+              "type": "string",
+              "value": "sentry.python"
+            },
+            "sentry.sdk.version": {
+              "type": "string",
+              "value": "3.1.0"
+            },
+            "sentry.segment.id": {
+              "type": "string",
+              "value": "986a6bde4735e6f3"
+            },
+            "sentry.segment.name": {
+              "type": "string",
+              "value": "invoke_agent agent"
+            },
+            "sentry.trace_lifecycle": {
+              "type": "string",
+              "value": "stream"
+            },
+            "trace_assurance.callback_result_digest": {
+              "type": "string",
+              "value": "7902699be42c8a8e46fbbb4501726517e86b22c56a189f7625a6da49081b2451"
+            }
+          },
+          "end_timestamp": 1798300195.135317,
+          "is_segment": false,
+          "name": "execute_tool ticket_count",
+          "parent_span_id": "986a6bde4735e6f3",
+          "span_id": "96760ca0a8b769ce",
+          "start_timestamp": 1798300195.114102,
+          "status": "ok",
+          "trace_id": "b845953f30ad4b59879f6e9c51188f7c"
+        },
+        {
+          "attributes": {
+            "gen_ai.agent.name": {
+              "type": "string",
+              "value": "agent"
+            },
+            "gen_ai.operation.name": {
+              "type": "string",
+              "value": "execute_tool"
+            },
+            "gen_ai.tool.call.id": {
+              "type": "string",
+              "value": "JABUjJLm0PFmkUsJ4ibnkr55AQOorfuU"
+            },
+            "gen_ai.tool.name": {
+              "type": "string",
+              "value": "ticket_count"
+            },
+            "sentry.environment": {
+              "type": "string",
+              "value": "trace-assurance-p9-local-recovery"
+            },
+            "sentry.op": {
+              "type": "string",
+              "value": "gen_ai.execute_tool"
+            },
+            "sentry.origin": {
+              "type": "string",
+              "value": "auto.ai.pydantic_ai"
+            },
+            "sentry.sdk.name": {
+              "type": "string",
+              "value": "sentry.python"
+            },
+            "sentry.sdk.version": {
+              "type": "string",
+              "value": "3.1.0"
+            },
+            "sentry.segment.id": {
+              "type": "string",
+              "value": "986a6bde4735e6f3"
+            },
+            "sentry.segment.name": {
+              "type": "string",
+              "value": "invoke_agent agent"
+            },
+            "sentry.trace_lifecycle": {
+              "type": "string",
+              "value": "stream"
+            },
+            "trace_assurance.callback_result_digest": {
+              "type": "string",
+              "value": "5feceb66ffc86f38d952786c6d696c79c2dbc239dd4e91b46729d73a27fb57e9"
+            }
+          },
+          "end_timestamp": 1798300195.235231,
+          "is_segment": false,
+          "name": "execute_tool ticket_count",
+          "parent_span_id": "986a6bde4735e6f3",
+          "span_id": "9f73f08b65722313",
+          "start_timestamp": 1798300195.113949,
+          "status": "ok",
+          "trace_id": "b845953f30ad4b59879f6e9c51188f7c"
+        },
+        {
+          "attributes": {
+            "gen_ai.agent.name": {
+              "type": "string",
+              "value": "agent"
+            },
+            "gen_ai.operation.name": {
+              "type": "string",
+              "value": "chat"
+            },
+            "gen_ai.provider.name": {
+              "type": "string",
+              "value": "openai"
+            },
+            "gen_ai.request.max_tokens": {
+              "type": "integer",
+              "value": 180
+            },
+            "gen_ai.request.model": {
+              "type": "string",
+              "value": "qwen3-local"
+            },
+            "gen_ai.request.temperature": {
+              "type": "double",
+              "value": 0.0
+            },
+            "gen_ai.response.id": {
+              "type": "string",
+              "value": "chatcmpl-CLwrc5stNJB05mI6NklDpzIJ1POE5uFU"
+            },
+            "gen_ai.response.model": {
+              "type": "string",
+              "value": "qwen3-local"
+            },
+            "gen_ai.usage.cache_creation.input_tokens": {
+              "type": "integer",
+              "value": 0
+            },
+            "gen_ai.usage.cache_read.input_tokens": {
+              "type": "integer",
+              "value": 0
+            },
+            "gen_ai.usage.input_tokens": {
+              "type": "integer",
+              "value": 283
+            },
+            "gen_ai.usage.output_tokens": {
+              "type": "integer",
+              "value": 8
+            },
+            "gen_ai.usage.total_tokens": {
+              "type": "integer",
+              "value": 291
+            },
+            "sentry.environment": {
+              "type": "string",
+              "value": "trace-assurance-p9-local-recovery"
+            },
+            "sentry.op": {
+              "type": "string",
+              "value": "gen_ai.chat"
+            },
+            "sentry.origin": {
+              "type": "string",
+              "value": "auto.ai.pydantic_ai"
+            },
+            "sentry.sdk.name": {
+              "type": "string",
+              "value": "sentry.python"
+            },
+            "sentry.sdk.version": {
+              "type": "string",
+              "value": "3.1.0"
+            },
+            "sentry.segment.id": {
+              "type": "string",
+              "value": "986a6bde4735e6f3"
+            },
+            "sentry.segment.name": {
+              "type": "string",
+              "value": "invoke_agent agent"
+            },
+            "sentry.trace_lifecycle": {
+              "type": "string",
+              "value": "stream"
+            },
+            "trace_assurance.delivered_results_digest": {
+              "type": "string",
+              "value": "7bf5549f4c60cbbad76316db5e61634d7000f1cd68867adca07d5f8db19448cd"
+            },
+            "trace_assurance.gate.decision": {
+              "type": "string",
+              "value": "ALLOW"
+            },
+            "trace_assurance.gate.dispatch_authorized": {
+              "type": "boolean",
+              "value": true
+            },
+            "trace_assurance.gate.reason": {
+              "type": "string",
+              "value": "exact_scoped_pre_dispatch"
+            },
+            "trace_assurance.recovery.candidate_decision": {
+              "type": "string",
+              "value": "ALLOW"
+            },
+            "trace_assurance.recovery.candidate_reason": {
+              "type": "string",
+              "value": "exact_scoped_pre_dispatch"
+            },
+            "trace_assurance.recovery.candidate_sha256": {
+              "type": "string",
+              "value": "e66f828015b1557f6bfa5603708c29c6b6f652bb1295234fd93d9a4cd4ed3124"
+            },
+            "trace_assurance.recovery.outcome": {
+              "type": "string",
+              "value": "NOT_ATTEMPTED"
+            },
+            "trace_assurance.request_assistant_semantic_digest": {
+              "type": "string",
+              "value": "beb01f4cd3c80c1669af3927c861a2c46c752d38441c773710ed89a3be561178"
+            },
+            "trace_assurance.request_message_digest": {
+              "type": "string",
+              "value": "8916f133b13e809b9d627a99a6062500d9ee6427e34036098153ea87082b523f"
+            },
+            "trace_assurance.response_assistant_projection_digest": {
+              "type": "string",
+              "value": "439572e8470f9f7a4614b6d8fad169dba0e4bc337e50c85b4891f6a4b4439f0e"
+            }
+          },
+          "end_timestamp": 1798300197.973129,
+          "is_segment": false,
+          "name": "chat qwen3-local",
+          "parent_span_id": "986a6bde4735e6f3",
+          "span_id": "85cc3c09c9d12905",
+          "start_timestamp": 1798300195.236033,
+          "status": "ok",
+          "trace_id": "b845953f30ad4b59879f6e9c51188f7c"
+        },
+        {
+          "attributes": {
+            "gen_ai.agent.name": {
+              "type": "string",
+              "value": "agent"
+            },
+            "gen_ai.operation.name": {
+              "type": "string",
+              "value": "invoke_agent"
+            },
+            "sentry.environment": {
+              "type": "string",
+              "value": "trace-assurance-p9-local-recovery"
+            },
+            "sentry.op": {
+              "type": "string",
+              "value": "gen_ai.invoke_agent"
+            },
+            "sentry.origin": {
+              "type": "string",
+              "value": "auto.ai.pydantic_ai"
+            },
+            "sentry.platform": {
+              "type": "string",
+              "value": "python"
+            },
+            "sentry.sdk.integrations": {
+              "type": "array",
+              "value": [
+                "pydantic_ai"
+              ]
+            },
+            "sentry.sdk.name": {
+              "type": "string",
+              "value": "sentry.python"
+            },
+            "sentry.sdk.version": {
+              "type": "string",
+              "value": "3.1.0"
+            },
+            "sentry.segment.id": {
+              "type": "string",
+              "value": "986a6bde4735e6f3"
+            },
+            "sentry.segment.name": {
+              "type": "string",
+              "value": "invoke_agent agent"
+            },
+            "sentry.segment.name.source": {
+              "type": "string",
+              "value": "custom"
+            },
+            "sentry.trace_lifecycle": {
+              "type": "string",
+              "value": "stream"
+            }
+          },
+          "end_timestamp": 1798300197.973838,
+          "is_segment": true,
+          "name": "invoke_agent agent",
+          "span_id": "986a6bde4735e6f3",
+          "start_timestamp": 1798300192.138629,
+          "status": "ok",
+          "trace_id": "b845953f30ad4b59879f6e9c51188f7c"
+        }
+      ],
+      "actual_provider_dispatches": 2,
+      "attempt": 4,
+      "attempted_model_requests": 2,
+      "candidate_body_sha256": "e66f828015b1557f6bfa5603708c29c6b6f652bb1295234fd93d9a4cd4ed3124",
+      "candidate_decision": [
+        "ALLOW",
+        "exact_scoped_pre_dispatch"
+      ],
+      "candidate_delivered_digests": [
+        {
+          "content_sha256": "5feceb66ffc86f38d952786c6d696c79c2dbc239dd4e91b46729d73a27fb57e9",
+          "id": "JABUjJLm0PFmkUsJ4ibnkr55AQOorfuU"
+        },
+        {
+          "content_sha256": "7902699be42c8a8e46fbbb4501726517e86b22c56a189f7625a6da49081b2451",
+          "id": "t1anyidXFGeqaTmcHoK9Nb1cKr1V6yfv"
+        }
+      ],
+      "candidate_map": "MATCH",
+      "case_id": "H03",
+      "controlled_snapshot_fault": false,
+      "final_attempted_delivery_digests": [
+        {
+          "content_sha256": "5feceb66ffc86f38d952786c6d696c79c2dbc239dd4e91b46729d73a27fb57e9",
+          "id": "JABUjJLm0PFmkUsJ4ibnkr55AQOorfuU"
+        },
+        {
+          "content_sha256": "7902699be42c8a8e46fbbb4501726517e86b22c56a189f7625a6da49081b2451",
+          "id": "t1anyidXFGeqaTmcHoK9Nb1cKr1V6yfv"
+        }
+      ],
+      "final_attempted_map": "MATCH",
+      "gate_decision": [
+        "ALLOW",
+        "exact_scoped_pre_dispatch"
+      ],
+      "gate_qualified": true,
+      "gate_snapshot_original": [
+        {
+          "attrs": {
+            "gen_ai.response.id": "chatcmpl-UehfFp7YdJVxQ8r7wClQi9JcyMuYBT3Y",
+            "gen_ai.usage.input_tokens": 223,
+            "gen_ai.usage.output_tokens": 40,
+            "sentry.op": "gen_ai.chat",
+            "trace_assurance.delivered_results_digest": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+            "trace_assurance.request_assistant_semantic_digest": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+            "trace_assurance.request_message_digest": "65f57233e14d64154f31d396c2f387a6fef975511bc2853d7e1c36833a7d5aa1",
+            "trace_assurance.response_assistant_projection_digest": "a43f7861c31e1443251f839a71b307cb7a1cd9cca4217854dd6b05cef95f45aa"
+          },
+          "name": "chat qwen3-local",
+          "parent_span_id": "986a6bde4735e6f3",
+          "span_id": "8f6b9beb312f3583",
+          "status": "ok",
+          "trace_id": "b845953f30ad4b59879f6e9c51188f7c"
+        },
+        {
+          "attrs": {
+            "gen_ai.tool.call.id": "t1anyidXFGeqaTmcHoK9Nb1cKr1V6yfv",
+            "gen_ai.tool.name": "ticket_count",
+            "sentry.op": "gen_ai.execute_tool",
+            "trace_assurance.callback_result_digest": "7902699be42c8a8e46fbbb4501726517e86b22c56a189f7625a6da49081b2451"
+          },
+          "name": "execute_tool ticket_count",
+          "parent_span_id": "986a6bde4735e6f3",
+          "span_id": "96760ca0a8b769ce",
+          "status": "ok",
+          "trace_id": "b845953f30ad4b59879f6e9c51188f7c"
+        },
+        {
+          "attrs": {
+            "gen_ai.tool.call.id": "JABUjJLm0PFmkUsJ4ibnkr55AQOorfuU",
+            "gen_ai.tool.name": "ticket_count",
+            "sentry.op": "gen_ai.execute_tool",
+            "trace_assurance.callback_result_digest": "5feceb66ffc86f38d952786c6d696c79c2dbc239dd4e91b46729d73a27fb57e9"
+          },
+          "name": "execute_tool ticket_count",
+          "parent_span_id": "986a6bde4735e6f3",
+          "span_id": "9f73f08b65722313",
+          "status": "ok",
+          "trace_id": "b845953f30ad4b59879f6e9c51188f7c"
+        }
+      ],
+      "gate_snapshot_used": [
+        {
+          "attrs": {
+            "gen_ai.response.id": "chatcmpl-UehfFp7YdJVxQ8r7wClQi9JcyMuYBT3Y",
+            "gen_ai.usage.input_tokens": 223,
+            "gen_ai.usage.output_tokens": 40,
+            "sentry.op": "gen_ai.chat",
+            "trace_assurance.delivered_results_digest": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+            "trace_assurance.request_assistant_semantic_digest": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+            "trace_assurance.request_message_digest": "65f57233e14d64154f31d396c2f387a6fef975511bc2853d7e1c36833a7d5aa1",
+            "trace_assurance.response_assistant_projection_digest": "a43f7861c31e1443251f839a71b307cb7a1cd9cca4217854dd6b05cef95f45aa"
+          },
+          "name": "chat qwen3-local",
+          "parent_span_id": "986a6bde4735e6f3",
+          "span_id": "8f6b9beb312f3583",
+          "status": "ok",
+          "trace_id": "b845953f30ad4b59879f6e9c51188f7c"
+        },
+        {
+          "attrs": {
+            "gen_ai.tool.call.id": "t1anyidXFGeqaTmcHoK9Nb1cKr1V6yfv",
+            "gen_ai.tool.name": "ticket_count",
+            "sentry.op": "gen_ai.execute_tool",
+            "trace_assurance.callback_result_digest": "7902699be42c8a8e46fbbb4501726517e86b22c56a189f7625a6da49081b2451"
+          },
+          "name": "execute_tool ticket_count",
+          "parent_span_id": "986a6bde4735e6f3",
+          "span_id": "96760ca0a8b769ce",
+          "status": "ok",
+          "trace_id": "b845953f30ad4b59879f6e9c51188f7c"
+        },
+        {
+          "attrs": {
+            "gen_ai.tool.call.id": "JABUjJLm0PFmkUsJ4ibnkr55AQOorfuU",
+            "gen_ai.tool.name": "ticket_count",
+            "sentry.op": "gen_ai.execute_tool",
+            "trace_assurance.callback_result_digest": "5feceb66ffc86f38d952786c6d696c79c2dbc239dd4e91b46729d73a27fb57e9"
+          },
+          "name": "execute_tool ticket_count",
+          "parent_span_id": "986a6bde4735e6f3",
+          "span_id": "9f73f08b65722313",
+          "status": "ok",
+          "trace_id": "b845953f30ad4b59879f6e9c51188f7c"
+        }
+      ],
+      "healthy_original_body_sha256": "e66f828015b1557f6bfa5603708c29c6b6f652bb1295234fd93d9a4cd4ed3124",
+      "minimized_frame_sha256": [
+        "4e65e8e2055d9f96ec79e7291c89a2f1bcbb7885b1c4d66ecbf61ecc8aebeece",
+        "9fc3e364c5311d2e1d8115259e6e64aac74a0230fa61db6a907b10e609beaf0c"
+      ],
+      "mode": "healthy_by_id",
+      "native_complete": true,
+      "native_response_shapes": [
+        {
+          "call_count": 2,
+          "finish_reason": "tool_calls",
+          "response_id": "chatcmpl-UehfFp7YdJVxQ8r7wClQi9JcyMuYBT3Y"
+        },
+        {
+          "call_count": 0,
+          "finish_reason": "stop",
+          "response_id": "chatcmpl-CLwrc5stNJB05mI6NklDpzIJ1POE5uFU"
+        }
+      ],
+      "native_usage": [
+        {
+          "input_tokens": 223,
+          "output_tokens": 40,
+          "total_tokens": 263
+        },
+        {
+          "input_tokens": 283,
+          "output_tokens": 8,
+          "total_tokens": 291
+        }
+      ],
+      "original_snapshot_decision": [],
+      "recovery_outcome": "NOT_ATTEMPTED",
+      "repaired_body_sha256": null,
+      "repaired_decision": null,
+      "repaired_equals_healthy_original": false,
+      "sealed_case_sha256": "906c4d9556ddb58e9369cd0d9980df5e2e5039280b46dd04c1147a480f990fe4",
+      "semantic_correct": true,
+      "snapshot_mutation_applied": false,
+      "strict_correct": false,
+      "strict_verifier_verdict": "EXACT_SCOPED_MODEL_AND_TOOL_DELIVERY",
+      "wall_ms": 5836.670999997295
+    },
+    {
+      "actual_callback_digests": [
+        {
+          "content_sha256": "d4735e3a265e16eee03f59718b9b5d03019c07d8b6c51f90da3a666eec13ab35",
+          "id": "QPn40FO2aO2kguYpuzvCbTt0SGaXzy5E"
+        },
+        {
+          "content_sha256": "9400f1b21cb527d7fa3d3eabba93557a18ebe7a2ca4e471cfe5e4c5b4ca7f767",
+          "id": "JscEfYkUq4U3JrRs8UY0nTiVssShO7HC"
+        }
+      ],
+      "actual_minimized_sdk_spans": [
+        {
+          "attributes": {
+            "gen_ai.agent.name": {
+              "type": "string",
+              "value": "agent"
+            },
+            "gen_ai.operation.name": {
+              "type": "string",
+              "value": "chat"
+            },
+            "gen_ai.provider.name": {
+              "type": "string",
+              "value": "openai"
+            },
+            "gen_ai.request.max_tokens": {
+              "type": "integer",
+              "value": 180
+            },
+            "gen_ai.request.model": {
+              "type": "string",
+              "value": "qwen3-local"
+            },
+            "gen_ai.request.temperature": {
+              "type": "double",
+              "value": 0.0
+            },
+            "gen_ai.response.id": {
+              "type": "string",
+              "value": "chatcmpl-I7kWD9UxRhMgNMWzxUWdHrCd29ZM5QFI"
+            },
+            "gen_ai.response.model": {
+              "type": "string",
+              "value": "qwen3-local"
+            },
+            "gen_ai.usage.cache_creation.input_tokens": {
+              "type": "integer",
+              "value": 0
+            },
+            "gen_ai.usage.cache_read.input_tokens": {
+              "type": "integer",
+              "value": 0
+            },
+            "gen_ai.usage.input_tokens": {
+              "type": "integer",
+              "value": 223
+            },
+            "gen_ai.usage.output_tokens": {
+              "type": "integer",
+              "value": 40
+            },
+            "gen_ai.usage.total_tokens": {
+              "type": "integer",
+              "value": 263
+            },
+            "sentry.environment": {
+              "type": "string",
+              "value": "trace-assurance-p9-local-recovery"
+            },
+            "sentry.op": {
+              "type": "string",
+              "value": "gen_ai.chat"
+            },
+            "sentry.origin": {
+              "type": "string",
+              "value": "auto.ai.pydantic_ai"
+            },
+            "sentry.sdk.name": {
+              "type": "string",
+              "value": "sentry.python"
+            },
+            "sentry.sdk.version": {
+              "type": "string",
+              "value": "3.1.0"
+            },
+            "sentry.segment.id": {
+              "type": "string",
+              "value": "9fedd050dc89251e"
+            },
+            "sentry.segment.name": {
+              "type": "string",
+              "value": "invoke_agent agent"
+            },
+            "sentry.trace_lifecycle": {
+              "type": "string",
+              "value": "stream"
+            },
+            "trace_assurance.delivered_results_digest": {
+              "type": "string",
+              "value": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+            },
+            "trace_assurance.request_assistant_semantic_digest": {
+              "type": "string",
+              "value": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+            },
+            "trace_assurance.request_message_digest": {
+              "type": "string",
+              "value": "9bd90bad4286909b4948637b65d6f9b090e22f32249ab014dea691c9936964a8"
+            },
+            "trace_assurance.response_assistant_projection_digest": {
+              "type": "string",
+              "value": "b43580b1b107be31753c90d89ba23bbd4b5a91e39c64fe6f45c8456a8872c4b3"
+            }
+          },
+          "end_timestamp": 1798300201.051512,
+          "is_segment": false,
+          "name": "chat qwen3-local",
+          "parent_span_id": "9fedd050dc89251e",
+          "span_id": "95303eed84d61706",
+          "start_timestamp": 1798300197.978032,
+          "status": "ok",
+          "trace_id": "41d665a9fd9148b286067f375da7c254"
+        },
+        {
+          "attributes": {
+            "gen_ai.agent.name": {
+              "type": "string",
+              "value": "agent"
+            },
+            "gen_ai.operation.name": {
+              "type": "string",
+              "value": "execute_tool"
+            },
+            "gen_ai.tool.call.id": {
+              "type": "string",
+              "value": "QPn40FO2aO2kguYpuzvCbTt0SGaXzy5E"
+            },
+            "gen_ai.tool.name": {
+              "type": "string",
+              "value": "ticket_count"
+            },
+            "sentry.environment": {
+              "type": "string",
+              "value": "trace-assurance-p9-local-recovery"
+            },
+            "sentry.op": {
+              "type": "string",
+              "value": "gen_ai.execute_tool"
+            },
+            "sentry.origin": {
+              "type": "string",
+              "value": "auto.ai.pydantic_ai"
+            },
+            "sentry.sdk.name": {
+              "type": "string",
+              "value": "sentry.python"
+            },
+            "sentry.sdk.version": {
+              "type": "string",
+              "value": "3.1.0"
+            },
+            "sentry.segment.id": {
+              "type": "string",
+              "value": "9fedd050dc89251e"
+            },
+            "sentry.segment.name": {
+              "type": "string",
+              "value": "invoke_agent agent"
+            },
+            "sentry.trace_lifecycle": {
+              "type": "string",
+              "value": "stream"
+            },
+            "trace_assurance.callback_result_digest": {
+              "type": "string",
+              "value": "d4735e3a265e16eee03f59718b9b5d03019c07d8b6c51f90da3a666eec13ab35"
+            }
+          },
+          "end_timestamp": 1798300201.073708,
+          "is_segment": false,
+          "name": "execute_tool ticket_count",
+          "parent_span_id": "9fedd050dc89251e",
+          "span_id": "8c70895f7352c462",
+          "start_timestamp": 1798300201.052375,
+          "status": "ok",
+          "trace_id": "41d665a9fd9148b286067f375da7c254"
+        },
+        {
+          "attributes": {
+            "gen_ai.agent.name": {
+              "type": "string",
+              "value": "agent"
+            },
+            "gen_ai.operation.name": {
+              "type": "string",
+              "value": "execute_tool"
+            },
+            "gen_ai.tool.call.id": {
+              "type": "string",
+              "value": "JscEfYkUq4U3JrRs8UY0nTiVssShO7HC"
+            },
+            "gen_ai.tool.name": {
+              "type": "string",
+              "value": "ticket_count"
+            },
+            "sentry.environment": {
+              "type": "string",
+              "value": "trace-assurance-p9-local-recovery"
+            },
+            "sentry.op": {
+              "type": "string",
+              "value": "gen_ai.execute_tool"
+            },
+            "sentry.origin": {
+              "type": "string",
+              "value": "auto.ai.pydantic_ai"
+            },
+            "sentry.sdk.name": {
+              "type": "string",
+              "value": "sentry.python"
+            },
+            "sentry.sdk.version": {
+              "type": "string",
+              "value": "3.1.0"
+            },
+            "sentry.segment.id": {
+              "type": "string",
+              "value": "9fedd050dc89251e"
+            },
+            "sentry.segment.name": {
+              "type": "string",
+              "value": "invoke_agent agent"
+            },
+            "sentry.trace_lifecycle": {
+              "type": "string",
+              "value": "stream"
+            },
+            "trace_assurance.callback_result_digest": {
+              "type": "string",
+              "value": "9400f1b21cb527d7fa3d3eabba93557a18ebe7a2ca4e471cfe5e4c5b4ca7f767"
+            }
+          },
+          "end_timestamp": 1798300201.173832,
+          "is_segment": false,
+          "name": "execute_tool ticket_count",
+          "parent_span_id": "9fedd050dc89251e",
+          "span_id": "a2fc7e5c9d79488e",
+          "start_timestamp": 1798300201.052597,
+          "status": "ok",
+          "trace_id": "41d665a9fd9148b286067f375da7c254"
+        },
+        {
+          "attributes": {
+            "gen_ai.agent.name": {
+              "type": "string",
+              "value": "agent"
+            },
+            "gen_ai.operation.name": {
+              "type": "string",
+              "value": "chat"
+            },
+            "gen_ai.provider.name": {
+              "type": "string",
+              "value": "openai"
+            },
+            "gen_ai.request.max_tokens": {
+              "type": "integer",
+              "value": 180
+            },
+            "gen_ai.request.model": {
+              "type": "string",
+              "value": "qwen3-local"
+            },
+            "gen_ai.request.temperature": {
+              "type": "double",
+              "value": 0.0
+            },
+            "sentry.environment": {
+              "type": "string",
+              "value": "trace-assurance-p9-local-recovery"
+            },
+            "sentry.op": {
+              "type": "string",
+              "value": "gen_ai.chat"
+            },
+            "sentry.origin": {
+              "type": "string",
+              "value": "auto.ai.pydantic_ai"
+            },
+            "sentry.sdk.name": {
+              "type": "string",
+              "value": "sentry.python"
+            },
+            "sentry.sdk.version": {
+              "type": "string",
+              "value": "3.1.0"
+            },
+            "sentry.segment.id": {
+              "type": "string",
+              "value": "9fedd050dc89251e"
+            },
+            "sentry.segment.name": {
+              "type": "string",
+              "value": "invoke_agent agent"
+            },
+            "sentry.trace_lifecycle": {
+              "type": "string",
+              "value": "stream"
+            },
+            "trace_assurance.gate.decision": {
+              "type": "string",
+              "value": "BLOCK_UNKNOWN"
+            },
+            "trace_assurance.gate.dispatch_authorized": {
+              "type": "boolean",
+              "value": false
+            },
+            "trace_assurance.gate.reason": {
+              "type": "string",
+              "value": "callback_telemetry"
+            },
+            "trace_assurance.recovery.candidate_decision": {
+              "type": "string",
+              "value": "BLOCK_UNKNOWN"
+            },
+            "trace_assurance.recovery.candidate_reason": {
+              "type": "string",
+              "value": "callback_telemetry"
+            },
+            "trace_assurance.recovery.candidate_sha256": {
+              "type": "string",
+              "value": "2dbf1902ced479d16485b716274e664b06f7291830d480dd2efc070980fc73e1"
+            },
+            "trace_assurance.recovery.outcome": {
+              "type": "string",
+              "value": "NOT_ATTEMPTED"
+            }
+          },
+          "end_timestamp": 1798300201.176741,
+          "is_segment": false,
+          "name": "chat qwen3-local",
+          "parent_span_id": "9fedd050dc89251e",
+          "span_id": "ac445ee86a76f7d0",
+          "start_timestamp": 1798300201.175103,
+          "status": "error",
+          "trace_id": "41d665a9fd9148b286067f375da7c254"
+        },
+        {
+          "attributes": {
+            "gen_ai.agent.name": {
+              "type": "string",
+              "value": "agent"
+            },
+            "gen_ai.operation.name": {
+              "type": "string",
+              "value": "invoke_agent"
+            },
+            "sentry.environment": {
+              "type": "string",
+              "value": "trace-assurance-p9-local-recovery"
+            },
+            "sentry.op": {
+              "type": "string",
+              "value": "gen_ai.invoke_agent"
+            },
+            "sentry.origin": {
+              "type": "string",
+              "value": "auto.ai.pydantic_ai"
+            },
+            "sentry.platform": {
+              "type": "string",
+              "value": "python"
+            },
+            "sentry.sdk.integrations": {
+              "type": "array",
+              "value": [
+                "pydantic_ai"
+              ]
+            },
+            "sentry.sdk.name": {
+              "type": "string",
+              "value": "sentry.python"
+            },
+            "sentry.sdk.version": {
+              "type": "string",
+              "value": "3.1.0"
+            },
+            "sentry.segment.id": {
+              "type": "string",
+              "value": "9fedd050dc89251e"
+            },
+            "sentry.segment.name": {
+              "type": "string",
+              "value": "invoke_agent agent"
+            },
+            "sentry.segment.name.source": {
+              "type": "string",
+              "value": "custom"
+            },
+            "sentry.trace_lifecycle": {
+              "type": "string",
+              "value": "stream"
+            }
+          },
+          "end_timestamp": 1798300201.178057,
+          "is_segment": true,
+          "name": "invoke_agent agent",
+          "span_id": "9fedd050dc89251e",
+          "start_timestamp": 1798300197.97707,
+          "status": "error",
+          "trace_id": "41d665a9fd9148b286067f375da7c254"
+        }
+      ],
+      "actual_provider_dispatches": 1,
+      "attempt": 5,
+      "attempted_model_requests": 2,
+      "candidate_body_sha256": "2dbf1902ced479d16485b716274e664b06f7291830d480dd2efc070980fc73e1",
+      "candidate_decision": [
+        "BLOCK_UNKNOWN",
+        "callback_telemetry"
+      ],
+      "candidate_delivered_digests": [
+        {
+          "content_sha256": "d4735e3a265e16eee03f59718b9b5d03019c07d8b6c51f90da3a666eec13ab35",
+          "id": "QPn40FO2aO2kguYpuzvCbTt0SGaXzy5E"
+        },
+        {
+          "content_sha256": "9400f1b21cb527d7fa3d3eabba93557a18ebe7a2ca4e471cfe5e4c5b4ca7f767",
+          "id": "JscEfYkUq4U3JrRs8UY0nTiVssShO7HC"
+        }
+      ],
+      "candidate_map": "MATCH",
+      "case_id": "H02",
+      "controlled_snapshot_fault": true,
+      "final_attempted_delivery_digests": [
+        {
+          "content_sha256": "d4735e3a265e16eee03f59718b9b5d03019c07d8b6c51f90da3a666eec13ab35",
+          "id": "QPn40FO2aO2kguYpuzvCbTt0SGaXzy5E"
+        },
+        {
+          "content_sha256": "9400f1b21cb527d7fa3d3eabba93557a18ebe7a2ca4e471cfe5e4c5b4ca7f767",
+          "id": "JscEfYkUq4U3JrRs8UY0nTiVssShO7HC"
+        }
+      ],
+      "final_attempted_map": "MATCH",
+      "gate_decision": [
+        "BLOCK_UNKNOWN",
+        "callback_telemetry"
+      ],
+      "gate_qualified": true,
+      "gate_snapshot_original": [
+        {
+          "attrs": {
+            "gen_ai.response.id": "chatcmpl-I7kWD9UxRhMgNMWzxUWdHrCd29ZM5QFI",
+            "gen_ai.usage.input_tokens": 223,
+            "gen_ai.usage.output_tokens": 40,
+            "sentry.op": "gen_ai.chat",
+            "trace_assurance.delivered_results_digest": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+            "trace_assurance.request_assistant_semantic_digest": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+            "trace_assurance.request_message_digest": "9bd90bad4286909b4948637b65d6f9b090e22f32249ab014dea691c9936964a8",
+            "trace_assurance.response_assistant_projection_digest": "b43580b1b107be31753c90d89ba23bbd4b5a91e39c64fe6f45c8456a8872c4b3"
+          },
+          "name": "chat qwen3-local",
+          "parent_span_id": "9fedd050dc89251e",
+          "span_id": "95303eed84d61706",
+          "status": "ok",
+          "trace_id": "41d665a9fd9148b286067f375da7c254"
+        },
+        {
+          "attrs": {
+            "gen_ai.tool.call.id": "QPn40FO2aO2kguYpuzvCbTt0SGaXzy5E",
+            "gen_ai.tool.name": "ticket_count",
+            "sentry.op": "gen_ai.execute_tool",
+            "trace_assurance.callback_result_digest": "d4735e3a265e16eee03f59718b9b5d03019c07d8b6c51f90da3a666eec13ab35"
+          },
+          "name": "execute_tool ticket_count",
+          "parent_span_id": "9fedd050dc89251e",
+          "span_id": "8c70895f7352c462",
+          "status": "ok",
+          "trace_id": "41d665a9fd9148b286067f375da7c254"
+        },
+        {
+          "attrs": {
+            "gen_ai.tool.call.id": "JscEfYkUq4U3JrRs8UY0nTiVssShO7HC",
+            "gen_ai.tool.name": "ticket_count",
+            "sentry.op": "gen_ai.execute_tool",
+            "trace_assurance.callback_result_digest": "9400f1b21cb527d7fa3d3eabba93557a18ebe7a2ca4e471cfe5e4c5b4ca7f767"
+          },
+          "name": "execute_tool ticket_count",
+          "parent_span_id": "9fedd050dc89251e",
+          "span_id": "a2fc7e5c9d79488e",
+          "status": "ok",
+          "trace_id": "41d665a9fd9148b286067f375da7c254"
+        }
+      ],
+      "gate_snapshot_used": [
+        {
+          "attrs": {
+            "gen_ai.response.id": "chatcmpl-I7kWD9UxRhMgNMWzxUWdHrCd29ZM5QFI",
+            "gen_ai.usage.input_tokens": 223,
+            "gen_ai.usage.output_tokens": 40,
+            "sentry.op": "gen_ai.chat",
+            "trace_assurance.delivered_results_digest": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+            "trace_assurance.request_assistant_semantic_digest": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+            "trace_assurance.request_message_digest": "9bd90bad4286909b4948637b65d6f9b090e22f32249ab014dea691c9936964a8",
+            "trace_assurance.response_assistant_projection_digest": "b43580b1b107be31753c90d89ba23bbd4b5a91e39c64fe6f45c8456a8872c4b3"
+          },
+          "name": "chat qwen3-local",
+          "parent_span_id": "9fedd050dc89251e",
+          "span_id": "95303eed84d61706",
+          "status": "ok",
+          "trace_id": "41d665a9fd9148b286067f375da7c254"
+        },
+        {
+          "attrs": {
+            "gen_ai.tool.call.id": "QPn40FO2aO2kguYpuzvCbTt0SGaXzy5E",
+            "gen_ai.tool.name": "ticket_count",
+            "sentry.op": "gen_ai.execute_tool"
+          },
+          "name": "execute_tool ticket_count",
+          "parent_span_id": "9fedd050dc89251e",
+          "span_id": "8c70895f7352c462",
+          "status": "ok",
+          "trace_id": "41d665a9fd9148b286067f375da7c254"
+        },
+        {
+          "attrs": {
+            "gen_ai.tool.call.id": "JscEfYkUq4U3JrRs8UY0nTiVssShO7HC",
+            "gen_ai.tool.name": "ticket_count",
+            "sentry.op": "gen_ai.execute_tool",
+            "trace_assurance.callback_result_digest": "9400f1b21cb527d7fa3d3eabba93557a18ebe7a2ca4e471cfe5e4c5b4ca7f767"
+          },
+          "name": "execute_tool ticket_count",
+          "parent_span_id": "9fedd050dc89251e",
+          "span_id": "a2fc7e5c9d79488e",
+          "status": "ok",
+          "trace_id": "41d665a9fd9148b286067f375da7c254"
+        }
+      ],
+      "healthy_original_body_sha256": "2dbf1902ced479d16485b716274e664b06f7291830d480dd2efc070980fc73e1",
+      "minimized_frame_sha256": [
+        "89b4ccfc1a208de8c5063388f5d70bb1be80f6b6d78b8cf6a9399d03d71495cd"
+      ],
+      "mode": "missing_receipt",
+      "native_complete": false,
+      "native_response_shapes": [
+        {
+          "call_count": 2,
+          "finish_reason": "tool_calls",
+          "response_id": "chatcmpl-I7kWD9UxRhMgNMWzxUWdHrCd29ZM5QFI"
+        }
+      ],
+      "native_usage": [
+        {
+          "input_tokens": 223,
+          "output_tokens": 40,
+          "total_tokens": 263
+        }
+      ],
+      "original_snapshot_decision": [
+        [
+          "ALLOW",
+          "exact_scoped_pre_dispatch"
+        ]
+      ],
+      "recovery_outcome": "NOT_ATTEMPTED",
+      "repaired_body_sha256": null,
+      "repaired_decision": null,
+      "repaired_equals_healthy_original": false,
+      "sealed_case_sha256": "76618db86bc9407203e730cda08c75c4b222f0f478a82b5a6242c3de26bf4669",
+      "semantic_correct": null,
+      "snapshot_mutation_applied": true,
+      "strict_correct": null,
+      "strict_verifier_verdict": "UNKNOWN_INCOMPLETE",
+      "wall_ms": 3202.4270829861052
+    },
+    {
+      "actual_callback_digests": [
+        {
+          "content_sha256": "535fa30d7e25dd8a49f1536779734ec8286108d115da5045d77f3b4185d8f790",
+          "id": "VC2nooFONdZ56aunEm1R4dXiXhAd6eZD"
+        },
+        {
+          "content_sha256": "4b227777d4dd1fc61c6f884f48641d02b4d121d3fd328cb08b5531fcacdabf8a",
+          "id": "I9rbGMAz2M2dXO06BpFF28SqzdeEhWW2"
+        }
+      ],
+      "actual_minimized_sdk_spans": [
+        {
+          "attributes": {
+            "gen_ai.agent.name": {
+              "type": "string",
+              "value": "agent"
+            },
+            "gen_ai.operation.name": {
+              "type": "string",
+              "value": "chat"
+            },
+            "gen_ai.provider.name": {
+              "type": "string",
+              "value": "openai"
+            },
+            "gen_ai.request.max_tokens": {
+              "type": "integer",
+              "value": 180
+            },
+            "gen_ai.request.model": {
+              "type": "string",
+              "value": "qwen3-local"
+            },
+            "gen_ai.request.temperature": {
+              "type": "double",
+              "value": 0.0
+            },
+            "gen_ai.response.id": {
+              "type": "string",
+              "value": "chatcmpl-kVnuE1iizLKcG8wt8n7YgFDV1UBnbrsw"
+            },
+            "gen_ai.response.model": {
+              "type": "string",
+              "value": "qwen3-local"
+            },
+            "gen_ai.usage.cache_creation.input_tokens": {
+              "type": "integer",
+              "value": 0
+            },
+            "gen_ai.usage.cache_read.input_tokens": {
+              "type": "integer",
+              "value": 0
+            },
+            "gen_ai.usage.input_tokens": {
+              "type": "integer",
+              "value": 223
+            },
+            "gen_ai.usage.output_tokens": {
+              "type": "integer",
+              "value": 40
+            },
+            "gen_ai.usage.total_tokens": {
+              "type": "integer",
+              "value": 263
+            },
+            "sentry.environment": {
+              "type": "string",
+              "value": "trace-assurance-p9-local-recovery"
+            },
+            "sentry.op": {
+              "type": "string",
+              "value": "gen_ai.chat"
+            },
+            "sentry.origin": {
+              "type": "string",
+              "value": "auto.ai.pydantic_ai"
+            },
+            "sentry.sdk.name": {
+              "type": "string",
+              "value": "sentry.python"
+            },
+            "sentry.sdk.version": {
+              "type": "string",
+              "value": "3.1.0"
+            },
+            "sentry.segment.id": {
+              "type": "string",
+              "value": "a336b43494e14e03"
+            },
+            "sentry.segment.name": {
+              "type": "string",
+              "value": "invoke_agent agent"
+            },
+            "sentry.trace_lifecycle": {
+              "type": "string",
+              "value": "stream"
+            },
+            "trace_assurance.delivered_results_digest": {
+              "type": "string",
+              "value": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+            },
+            "trace_assurance.request_assistant_semantic_digest": {
+              "type": "string",
+              "value": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+            },
+            "trace_assurance.request_message_digest": {
+              "type": "string",
+              "value": "9bd90bad4286909b4948637b65d6f9b090e22f32249ab014dea691c9936964a8"
+            },
+            "trace_assurance.response_assistant_projection_digest": {
+              "type": "string",
+              "value": "8daed24640a17dc9c6a8b1e55b0aaf5cc9934a1b3380a0754d66b74432f0b510"
+            }
+          },
+          "end_timestamp": 1798300204.290032,
+          "is_segment": false,
+          "name": "chat qwen3-local",
+          "parent_span_id": "a336b43494e14e03",
+          "span_id": "ac80bd9fc3b3de75",
+          "start_timestamp": 1798300201.182314,
+          "status": "ok",
+          "trace_id": "9501f2e846fa4076b27b86cc556edd6b"
+        },
+        {
+          "attributes": {
+            "gen_ai.agent.name": {
+              "type": "string",
+              "value": "agent"
+            },
+            "gen_ai.operation.name": {
+              "type": "string",
+              "value": "execute_tool"
+            },
+            "gen_ai.tool.call.id": {
+              "type": "string",
+              "value": "VC2nooFONdZ56aunEm1R4dXiXhAd6eZD"
+            },
+            "gen_ai.tool.name": {
+              "type": "string",
+              "value": "ticket_count"
+            },
+            "sentry.environment": {
+              "type": "string",
+              "value": "trace-assurance-p9-local-recovery"
+            },
+            "sentry.op": {
+              "type": "string",
+              "value": "gen_ai.execute_tool"
+            },
+            "sentry.origin": {
+              "type": "string",
+              "value": "auto.ai.pydantic_ai"
+            },
+            "sentry.sdk.name": {
+              "type": "string",
+              "value": "sentry.python"
+            },
+            "sentry.sdk.version": {
+              "type": "string",
+              "value": "3.1.0"
+            },
+            "sentry.segment.id": {
+              "type": "string",
+              "value": "a336b43494e14e03"
+            },
+            "sentry.segment.name": {
+              "type": "string",
+              "value": "invoke_agent agent"
+            },
+            "sentry.trace_lifecycle": {
+              "type": "string",
+              "value": "stream"
+            },
+            "trace_assurance.callback_result_digest": {
+              "type": "string",
+              "value": "535fa30d7e25dd8a49f1536779734ec8286108d115da5045d77f3b4185d8f790"
+            }
+          },
+          "end_timestamp": 1798300204.312578,
+          "is_segment": false,
+          "name": "execute_tool ticket_count",
+          "parent_span_id": "a336b43494e14e03",
+          "span_id": "ba18c8367c89ccf1",
+          "start_timestamp": 1798300204.291274,
+          "status": "ok",
+          "trace_id": "9501f2e846fa4076b27b86cc556edd6b"
+        },
+        {
+          "attributes": {
+            "gen_ai.agent.name": {
+              "type": "string",
+              "value": "agent"
+            },
+            "gen_ai.operation.name": {
+              "type": "string",
+              "value": "execute_tool"
+            },
+            "gen_ai.tool.call.id": {
+              "type": "string",
+              "value": "I9rbGMAz2M2dXO06BpFF28SqzdeEhWW2"
+            },
+            "gen_ai.tool.name": {
+              "type": "string",
+              "value": "ticket_count"
+            },
+            "sentry.environment": {
+              "type": "string",
+              "value": "trace-assurance-p9-local-recovery"
+            },
+            "sentry.op": {
+              "type": "string",
+              "value": "gen_ai.execute_tool"
+            },
+            "sentry.origin": {
+              "type": "string",
+              "value": "auto.ai.pydantic_ai"
+            },
+            "sentry.sdk.name": {
+              "type": "string",
+              "value": "sentry.python"
+            },
+            "sentry.sdk.version": {
+              "type": "string",
+              "value": "3.1.0"
+            },
+            "sentry.segment.id": {
+              "type": "string",
+              "value": "a336b43494e14e03"
+            },
+            "sentry.segment.name": {
+              "type": "string",
+              "value": "invoke_agent agent"
+            },
+            "sentry.trace_lifecycle": {
+              "type": "string",
+              "value": "stream"
+            },
+            "trace_assurance.callback_result_digest": {
+              "type": "string",
+              "value": "4b227777d4dd1fc61c6f884f48641d02b4d121d3fd328cb08b5531fcacdabf8a"
+            }
+          },
+          "end_timestamp": 1798300204.412819,
+          "is_segment": false,
+          "name": "execute_tool ticket_count",
+          "parent_span_id": "a336b43494e14e03",
+          "span_id": "8f48be3080a6aa94",
+          "start_timestamp": 1798300204.291487,
+          "status": "ok",
+          "trace_id": "9501f2e846fa4076b27b86cc556edd6b"
+        },
+        {
+          "attributes": {
+            "gen_ai.agent.name": {
+              "type": "string",
+              "value": "agent"
+            },
+            "gen_ai.operation.name": {
+              "type": "string",
+              "value": "chat"
+            },
+            "gen_ai.provider.name": {
+              "type": "string",
+              "value": "openai"
+            },
+            "gen_ai.request.max_tokens": {
+              "type": "integer",
+              "value": 180
+            },
+            "gen_ai.request.model": {
+              "type": "string",
+              "value": "qwen3-local"
+            },
+            "gen_ai.request.temperature": {
+              "type": "double",
+              "value": 0.0
+            },
+            "sentry.environment": {
+              "type": "string",
+              "value": "trace-assurance-p9-local-recovery"
+            },
+            "sentry.op": {
+              "type": "string",
+              "value": "gen_ai.chat"
+            },
+            "sentry.origin": {
+              "type": "string",
+              "value": "auto.ai.pydantic_ai"
+            },
+            "sentry.sdk.name": {
+              "type": "string",
+              "value": "sentry.python"
+            },
+            "sentry.sdk.version": {
+              "type": "string",
+              "value": "3.1.0"
+            },
+            "sentry.segment.id": {
+              "type": "string",
+              "value": "a336b43494e14e03"
+            },
+            "sentry.segment.name": {
+              "type": "string",
+              "value": "invoke_agent agent"
+            },
+            "sentry.trace_lifecycle": {
+              "type": "string",
+              "value": "stream"
+            },
+            "trace_assurance.gate.decision": {
+              "type": "string",
+              "value": "BLOCK_UNKNOWN"
+            },
+            "trace_assurance.gate.dispatch_authorized": {
+              "type": "boolean",
+              "value": false
+            },
+            "trace_assurance.gate.reason": {
+              "type": "string",
+              "value": "callback_telemetry"
+            },
+            "trace_assurance.recovery.candidate_decision": {
+              "type": "string",
+              "value": "BLOCK_UNKNOWN"
+            },
+            "trace_assurance.recovery.candidate_reason": {
+              "type": "string",
+              "value": "callback_telemetry"
+            },
+            "trace_assurance.recovery.candidate_sha256": {
+              "type": "string",
+              "value": "0cadc8982cde519b6733044912283d90b6b5c95f79353774547a539309e36060"
+            },
+            "trace_assurance.recovery.outcome": {
+              "type": "string",
+              "value": "NOT_ATTEMPTED"
+            }
+          },
+          "end_timestamp": 1798300204.416396,
+          "is_segment": false,
+          "name": "chat qwen3-local",
+          "parent_span_id": "a336b43494e14e03",
+          "span_id": "83b59b5e63f62dc0",
+          "start_timestamp": 1798300204.414044,
+          "status": "error",
+          "trace_id": "9501f2e846fa4076b27b86cc556edd6b"
+        },
+        {
+          "attributes": {
+            "gen_ai.agent.name": {
+              "type": "string",
+              "value": "agent"
+            },
+            "gen_ai.operation.name": {
+              "type": "string",
+              "value": "invoke_agent"
+            },
+            "sentry.environment": {
+              "type": "string",
+              "value": "trace-assurance-p9-local-recovery"
+            },
+            "sentry.op": {
+              "type": "string",
+              "value": "gen_ai.invoke_agent"
+            },
+            "sentry.origin": {
+              "type": "string",
+              "value": "auto.ai.pydantic_ai"
+            },
+            "sentry.platform": {
+              "type": "string",
+              "value": "python"
+            },
+            "sentry.sdk.integrations": {
+              "type": "array",
+              "value": [
+                "pydantic_ai"
+              ]
+            },
+            "sentry.sdk.name": {
+              "type": "string",
+              "value": "sentry.python"
+            },
+            "sentry.sdk.version": {
+              "type": "string",
+              "value": "3.1.0"
+            },
+            "sentry.segment.id": {
+              "type": "string",
+              "value": "a336b43494e14e03"
+            },
+            "sentry.segment.name": {
+              "type": "string",
+              "value": "invoke_agent agent"
+            },
+            "sentry.segment.name.source": {
+              "type": "string",
+              "value": "custom"
+            },
+            "sentry.trace_lifecycle": {
+              "type": "string",
+              "value": "stream"
+            }
+          },
+          "end_timestamp": 1798300204.418386,
+          "is_segment": true,
+          "name": "invoke_agent agent",
+          "span_id": "a336b43494e14e03",
+          "start_timestamp": 1798300201.181315,
+          "status": "error",
+          "trace_id": "9501f2e846fa4076b27b86cc556edd6b"
+        }
+      ],
+      "actual_provider_dispatches": 1,
+      "attempt": 6,
+      "attempted_model_requests": 2,
+      "candidate_body_sha256": "0cadc8982cde519b6733044912283d90b6b5c95f79353774547a539309e36060",
+      "candidate_decision": [
+        "BLOCK_UNKNOWN",
+        "callback_telemetry"
+      ],
+      "candidate_delivered_digests": [
+        {
+          "content_sha256": "535fa30d7e25dd8a49f1536779734ec8286108d115da5045d77f3b4185d8f790",
+          "id": "VC2nooFONdZ56aunEm1R4dXiXhAd6eZD"
+        },
+        {
+          "content_sha256": "4b227777d4dd1fc61c6f884f48641d02b4d121d3fd328cb08b5531fcacdabf8a",
+          "id": "I9rbGMAz2M2dXO06BpFF28SqzdeEhWW2"
+        }
+      ],
+      "candidate_map": "MATCH",
+      "case_id": "H04",
+      "controlled_snapshot_fault": true,
+      "final_attempted_delivery_digests": [
+        {
+          "content_sha256": "535fa30d7e25dd8a49f1536779734ec8286108d115da5045d77f3b4185d8f790",
+          "id": "VC2nooFONdZ56aunEm1R4dXiXhAd6eZD"
+        },
+        {
+          "content_sha256": "4b227777d4dd1fc61c6f884f48641d02b4d121d3fd328cb08b5531fcacdabf8a",
+          "id": "I9rbGMAz2M2dXO06BpFF28SqzdeEhWW2"
+        }
+      ],
+      "final_attempted_map": "MATCH",
+      "gate_decision": [
+        "BLOCK_UNKNOWN",
+        "callback_telemetry"
+      ],
+      "gate_qualified": true,
+      "gate_snapshot_original": [
+        {
+          "attrs": {
+            "gen_ai.response.id": "chatcmpl-kVnuE1iizLKcG8wt8n7YgFDV1UBnbrsw",
+            "gen_ai.usage.input_tokens": 223,
+            "gen_ai.usage.output_tokens": 40,
+            "sentry.op": "gen_ai.chat",
+            "trace_assurance.delivered_results_digest": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+            "trace_assurance.request_assistant_semantic_digest": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+            "trace_assurance.request_message_digest": "9bd90bad4286909b4948637b65d6f9b090e22f32249ab014dea691c9936964a8",
+            "trace_assurance.response_assistant_projection_digest": "8daed24640a17dc9c6a8b1e55b0aaf5cc9934a1b3380a0754d66b74432f0b510"
+          },
+          "name": "chat qwen3-local",
+          "parent_span_id": "a336b43494e14e03",
+          "span_id": "ac80bd9fc3b3de75",
+          "status": "ok",
+          "trace_id": "9501f2e846fa4076b27b86cc556edd6b"
+        },
+        {
+          "attrs": {
+            "gen_ai.tool.call.id": "VC2nooFONdZ56aunEm1R4dXiXhAd6eZD",
+            "gen_ai.tool.name": "ticket_count",
+            "sentry.op": "gen_ai.execute_tool",
+            "trace_assurance.callback_result_digest": "535fa30d7e25dd8a49f1536779734ec8286108d115da5045d77f3b4185d8f790"
+          },
+          "name": "execute_tool ticket_count",
+          "parent_span_id": "a336b43494e14e03",
+          "span_id": "ba18c8367c89ccf1",
+          "status": "ok",
+          "trace_id": "9501f2e846fa4076b27b86cc556edd6b"
+        },
+        {
+          "attrs": {
+            "gen_ai.tool.call.id": "I9rbGMAz2M2dXO06BpFF28SqzdeEhWW2",
+            "gen_ai.tool.name": "ticket_count",
+            "sentry.op": "gen_ai.execute_tool",
+            "trace_assurance.callback_result_digest": "4b227777d4dd1fc61c6f884f48641d02b4d121d3fd328cb08b5531fcacdabf8a"
+          },
+          "name": "execute_tool ticket_count",
+          "parent_span_id": "a336b43494e14e03",
+          "span_id": "8f48be3080a6aa94",
+          "status": "ok",
+          "trace_id": "9501f2e846fa4076b27b86cc556edd6b"
+        }
+      ],
+      "gate_snapshot_used": [
+        {
+          "attrs": {
+            "gen_ai.response.id": "chatcmpl-kVnuE1iizLKcG8wt8n7YgFDV1UBnbrsw",
+            "gen_ai.usage.input_tokens": 223,
+            "gen_ai.usage.output_tokens": 40,
+            "sentry.op": "gen_ai.chat",
+            "trace_assurance.delivered_results_digest": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+            "trace_assurance.request_assistant_semantic_digest": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+            "trace_assurance.request_message_digest": "9bd90bad4286909b4948637b65d6f9b090e22f32249ab014dea691c9936964a8",
+            "trace_assurance.response_assistant_projection_digest": "8daed24640a17dc9c6a8b1e55b0aaf5cc9934a1b3380a0754d66b74432f0b510"
+          },
+          "name": "chat qwen3-local",
+          "parent_span_id": "a336b43494e14e03",
+          "span_id": "ac80bd9fc3b3de75",
+          "status": "ok",
+          "trace_id": "9501f2e846fa4076b27b86cc556edd6b"
+        },
+        {
+          "attrs": {
+            "gen_ai.tool.call.id": "VC2nooFONdZ56aunEm1R4dXiXhAd6eZD",
+            "gen_ai.tool.name": "ticket_count",
+            "sentry.op": "gen_ai.execute_tool",
+            "trace_assurance.callback_result_digest": "535fa30d7e25dd8a49f1536779734ec8286108d115da5045d77f3b4185d8f790"
+          },
+          "name": "execute_tool ticket_count",
+          "parent_span_id": "a336b43494e14e03",
+          "span_id": "ba18c8367c89ccf1",
+          "status": "ok",
+          "trace_id": "9501f2e846fa4076b27b86cc556edd6b"
+        },
+        {
+          "attrs": {
+            "gen_ai.tool.call.id": "I9rbGMAz2M2dXO06BpFF28SqzdeEhWW2",
+            "gen_ai.tool.name": "ticket_count",
+            "sentry.op": "gen_ai.execute_tool",
+            "trace_assurance.callback_result_digest": "4b227777d4dd1fc61c6f884f48641d02b4d121d3fd328cb08b5531fcacdabf8a"
+          },
+          "name": "execute_tool ticket_count",
+          "parent_span_id": "1111111111111111",
+          "span_id": "8f48be3080a6aa94",
+          "status": "ok",
+          "trace_id": "9501f2e846fa4076b27b86cc556edd6b"
+        }
+      ],
+      "healthy_original_body_sha256": "0cadc8982cde519b6733044912283d90b6b5c95f79353774547a539309e36060",
+      "minimized_frame_sha256": [
+        "600d78114bad3176af9305626be04cce88a2a44c5b630da039cb06445f698abf"
+      ],
+      "mode": "wrong_parent",
+      "native_complete": false,
+      "native_response_shapes": [
+        {
+          "call_count": 2,
+          "finish_reason": "tool_calls",
+          "response_id": "chatcmpl-kVnuE1iizLKcG8wt8n7YgFDV1UBnbrsw"
+        }
+      ],
+      "native_usage": [
+        {
+          "input_tokens": 223,
+          "output_tokens": 40,
+          "total_tokens": 263
+        }
+      ],
+      "original_snapshot_decision": [
+        [
+          "ALLOW",
+          "exact_scoped_pre_dispatch"
+        ]
+      ],
+      "recovery_outcome": "NOT_ATTEMPTED",
+      "repaired_body_sha256": null,
+      "repaired_decision": null,
+      "repaired_equals_healthy_original": false,
+      "sealed_case_sha256": "325448b0184c3901a62ff69515edca98bde3d37d5e3ce954951855265d5dfd0f",
+      "semantic_correct": null,
+      "snapshot_mutation_applied": true,
+      "strict_correct": null,
+      "strict_verifier_verdict": "UNKNOWN_INCOMPLETE",
+      "wall_ms": 3238.482332963031
+    }
+  ],
+  "confusion_counts": {
+    "recovered_before_dispatch": 2,
+    "semantic_correct_allowed": 4,
+    "strict_correct_allowed": 0,
+    "unchanged_allow": 2,
+    "unknown_blocked": 2
+  },
+  "schema": "p9-scoped-recovery-public-projection-v1",
+  "scope": "Actual fresh local synthetic workflow, six preregistered cases, no hosted P9 readback yet. Two deliberately reordered candidates are corrected before dispatch; controlled observer copy faults are not missing hosted spans. Native digests are recorded metadata not a public raw-payload reproduction; hashes of small synthetic values are not a confidentiality guarantee. Exact direct ID map is a strong comparator, no production prevalence or causal latency claim. Strict one-letter answer format failed all four allowed. No raw prompts, tool outputs or owner details.",
+  "source_result_sha256": "ba9554e5c1f03b0c37f7006bc90b7c72d88fd835429720aa2ec43f507f775df4",
+  "summary": {
+    "actual_chat_usage": {
+      "input_tokens": 2472,
+      "output_tokens": 272,
+      "total_tokens": 2744
+    },
+    "actual_provider_dispatches": 10,
+    "all_original_ids_timestamps_status_preserved": true,
+    "attempted_model_requests": 12,
+    "end_utc_max": "2026-12-26T15:50:04.418386+00:00",
+    "frame_bytes_total": 51908,
+    "frame_count": 9,
+    "no_reused_prior_span_ids": true,
+    "packet_set_sha256": "2c729f26ea92235f3f5f145b64dfa28473394afedc3401eae08f887c3d23c9a2",
+    "source_result_sha256": "ba9554e5c1f03b0c37f7006bc90b7c72d88fd835429720aa2ec43f507f775df4",
+    "span_count": 30,
+    "start_utc_min": "2026-12-26T15:49:34.864877+00:00",
+    "trace_count": 6
+  },
+  "transform_sha256": "c848647734d3b766ce8b2bc243be77926d87e55bb032eff42dbc03833d580134"
+}

@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""One-command standard-library checks for the recorded P6, fresh P7 and P8.
+"""One-command standard-library checks for the recorded P6, fresh P7, P8 and P9.
 No live provider or Sentry access. Offline checking is not event authentication.
 """
 import collections,hashlib,json,subprocess,sys
@@ -23,7 +23,7 @@ def p8_hosted_summary():
     if expected!=got or gates['gate_span_count']!=11 or gates['blocked_response_id_and_normal_token_usage_absent']!=6 or gates['allowed_response_id_and_usage_present']!=5:raise ValueError('P8 gate readback summary mismatch')
     print(json.dumps({'P8_hosted_summary':'MATCH','recorded_trace_ids':11,'recorded_hosted_span_count':55,'scope':'pinned summary consistency only, not independent hosted readback'}))
 def main():
-    cmds=[(ROOT,['p5/assure_p5.py','evidence/p6-native-minimized.json','--compare-recorded-pair']),(ROOT,['inspect_delivery.py']),(ROOT,['-m','unittest','-v','test_inspect_delivery']),(ROOT,['p5/verify_p8.py']),(ROOT/'p5',['-m','unittest','-v','test_native_delivery_receipt','test_rc7_receipt_binding','test_rc8_canonical','test_p8_predispatch'])]
+    cmds=[(ROOT,['p5/assure_p5.py','evidence/p6-native-minimized.json','--compare-recorded-pair']),(ROOT,['inspect_delivery.py']),(ROOT,['-m','unittest','-v','test_inspect_delivery']),(ROOT,['p5/verify_p8.py']),(ROOT/'p5',['-m','unittest','-v','test_native_delivery_receipt','test_rc7_receipt_binding','test_rc8_canonical','test_p8_predispatch']),(ROOT,['p5/verify_p9.py']),(ROOT/'p5',['-m','unittest','-v','test_p9_recovery_projection'])]
     try:
         p7_summary();p8_hosted_summary()
         for cwd,args in cmds:subprocess.run([sys.executable,'-B',*args],cwd=cwd,check=True)

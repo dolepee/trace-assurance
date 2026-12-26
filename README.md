@@ -1,13 +1,13 @@
 # Trace Assurance | standalone reviewer kit
-A focused, offline verification kit for the recorded two-queue agent delivery experiment.
+A focused, offline verification kit for the recorded two-queue agent delivery, pre-dispatch guard and scoped recovery experiments.
 
 ## Judge in under two minutes (no login)
 
-- Open [judge-replay.html](judge-replay.html) locally, or rebuild `python -B build_judge_replay.py . --p8 > judge-replay.html`. Inspect the 11 local P8 pre-dispatch cases and the original P6 fault, corrected run and clearly labeled synthetic boundary control. The replay is self-contained and makes no live calls.
-- Run `python -B verify_all.py` for 60 standard-library unit tests plus the recorded P6, P7 and P8 structural verifier checks. No API key, model or Sentry login.
-- [Challenge article](https://dev.to/qdee/two-tool-calls-five-green-spans-the-wrong-queue-2kf) · [Original demo (before P8)](https://youtu.be/asYQ-IsTDkY).
+- Open the [no-login judge replay](https://trace-assurance.dolepee.com/) or [judge-replay.html](judge-replay.html) locally, or rebuild `python -B build_judge_replay.py . --p8 --p9 > judge-replay.html`. Inspect the six actual P9 recovery cases, 11 actual P8 pre-dispatch cases and original P6 fault/correction with clearly labeled synthetic boundary control. The replay logic is self-contained and makes no live model or Sentry calls.
+- Run `python -B verify_all.py` for 72 standard-library unit tests plus the recorded P6, P7, P8 and P9 structural verifier checks. No API key, model or Sentry login.
+- [Challenge article](https://dev.to/qdee/two-tool-calls-five-green-spans-the-wrong-queue-2kf) · [Original demo (before P8/P9)](https://youtu.be/asYQ-IsTDkY).
 
-The replay's P8 panel is deliberately scoped to local actual evidence. The separate hosted graph and gate detail observations are recorded below; these are not live calls from the replay.
+The replay's P8 and P9 panels are deliberately scoped to their separate local actual cohorts. The separate P7/P8/P9 hosted graph and gate detail observations are recorded below; these are not live calls from the replay.
 
 Recompute the actual recorded synthetic two-queue experiment in ordinary Python 3.12; the verifier and core tests are standard-library only and require no install, network, API key, account, model or Sentry access.
 
@@ -56,6 +56,31 @@ python -B -m unittest -v test_p8_predispatch
 ```
 
 The offline command recomputes the exact recorded scoped decisions, named direct comparator, original/altered telemetry controls, local SDK gate states and actual provider count from the two pinned safe projections. It reconstructs the earlier gate boundary from sealed callback/request/response events; it does not re-run a model, authenticate arbitrary rewritten files, or query Sentry. Both projection file SHA-256 hashes are pinned in the verifier. The evidence was regenerated from all eleven immutable per-attempt records after discovering that a convenience aggregate reused a mutable SDK snapshot list across rows; the originals and actual counts/decisions were retained, no model rerun was performed, and the future private runner deep-copies those per-attempt snapshots. The public source contains the portable gate, replay verifier and minimized proof, not the private native runtime, transport sender, credentials or raw provider messages. Digests of fictional values remain guessable and are not anonymization.
+
+## P9: scoped recovery before provider dispatch
+
+P9 is a distinct six-workflow controlled local experiment. It tests recovery rather than changing the earlier P8 guard-only evidence. When two distinct native callback results are transposed, the bounded recovery can reconstruct the intended candidate, re-run the scoped guard and dispatch only if the repaired candidate is qualified. A healthy candidate is unchanged. If independent callback telemetry is missing or has the wrong parent, the guard fails closed instead of guessing.
+
+| Actual local P9 outcome | Workflows | Actual second provider dispatch |
+| --- | ---: | ---: |
+| Deliberate two-result transposition repaired before dispatch | 2 | 2 |
+| Healthy candidate allowed unchanged | 2 | 2 |
+| Controlled local telemetry-only UNKNOWN, no repair attempted | 2 | 0 |
+
+The two repaired requests matched the original healthy request bytes in the retained private native evidence. The public projection preserves their candidate, repaired and original SHA-256 values, exact result/identity mappings, local gate details and actual provider dispatch evidence; the public verifier checks digest equality and typed recorded structure, not independent raw-byte reproduction of the withheld request bodies. Six native workflows made 12 prospective model requests, of which 10 reached the provider. They produced 30 genuine local SDK spans (six roots, twelve tool spans and twelve chat attempt spans), with actual model usage of 2,472 input + 272 output = 2,744 tokens. All four allowed workflows selected the correct queue semantically; none met the strict one-letter A/B output requirement. No answer was produced or scored for the two blocked second requests.
+
+The direct ID-to-result map catches the deliberately swapped candidate too; P9 is not proof that Sentry alone detects or repairs the fault. The two UNKNOWN cases deliberately changed a separate local observer snapshot (removed callback receipt or wrong parent), not a hosted Sentry outage. It is a bounded opt-in fail-closed recovery policy; no production-wide recovery, causal latency or confidentiality claim. The original private full request bodies, raw prompts, tool outputs, owner details, credentials and telemetry sender are not in this release. Hashes of low-entropy fictional values are guessable, not anonymization.
+
+A separate signed-in Sentry readback in the existing private Sentry project matched the exact rendered set of all 30 span IDs across six P9 traces, and all six gate decisions, reasons, dispatch flags, statuses, candidate/recovery digests and repaired-digest presence or absence. Both deliberate transpositions read back BLOCK_MISMATCH → RECOVERED_BEFORE_DISPATCH → ALLOW (ok); two healthy candidates ALLOW / NOT_ATTEMPTED (ok); two UNKNOWN cases BLOCK_UNKNOWN / callback_telemetry / NOT_ATTEMPTED (error, dispatch false). The blocked attempts lacked response IDs and normal usage; all four allowed second-call provider response IDs and input/output/total token values matched (284/8/292, 284/8/292, 283/8/291, 283/8/291; cache 0). Across the separate fresh P7/P8/P9 cohorts there were 33 distinct hosted traces and 165 spans, excluding the earlier P6 pair. This is exact rendered span-ID and scoped gate-detail readback, not a full raw-message or all-span-attribute audit. The offline verifier checks the local digest projection, not live Sentry.
+
+The P9 local portable verifier and scoped pure recovery helper are in `p5/`; the exact public-safe projection is [evidence/p9-local-recovery-evidence.json](evidence/p9-local-recovery-evidence.json), SHA-256 `6b6baf9e6f40682c2e0c7515ee6227fd42a4b35047eb8fc95af027ae95df608f`.
+
+```sh
+python -B p5/verify_p9.py
+cd p5 && python -B -m unittest -v test_p9_recovery_projection
+```
+
+The P6, P7, P8 and P9 evidence populations are distinct; no aggregate is promoted beyond its recorded scope. The public replay shows only recorded evidence and does not make a live provider or Sentry request.
 
 ## Attribution and rights
 Written by Abdulqodir Iyanda as a solo project with AI-assisted development. Uses Python standard library and separately the SDK and framework concepts from [Sentry Python Agent Tracing](https://docs.sentry.io/platforms/python/agent-tracing/manual-instrumentation/) and [Pydantic AI](https://github.com/pydantic/pydantic-ai). The real qualification used Pydantic AI 2.83.0, Sentry SDK 3.1.0, local Qwen3 4B and llama.cpp b12892. This minimal offline package does not incorporate their runtime source, models, binaries, package archives or keys. Parallel scope isolation is an existing pattern; [related challenge entry](https://dev.to/nexo_47/two-runs-shared-one-trace-seven-parallel-tools-had-the-wrong-parent-sentry-exposed-both-4ml6) independently demonstrates the problem. The original project software and its associated documentation are licensed under MIT (see LICENSE). The two minimized fictional experiment evidence JSON files are supplied for reproducibility and review, distinct from the software license; no rights to third-party software, model weights or services are granted. No credentials or account access needed. This release contains only the scoped independent verifier, its adapter, tests and minimized recorded evidence; not the complete private agent runtime or a hosted sender.
