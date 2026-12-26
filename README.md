@@ -3,9 +3,11 @@ A focused, offline verification kit for the recorded two-queue agent delivery, p
 
 ## Judge in under two minutes (no login)
 
-- Open the [no-login judge replay](https://trace-assurance.dolepee.com/) or [judge-replay.html](judge-replay.html) locally, or rebuild `python -B build_judge_replay.py . --p8 --p9 > judge-replay.html`. Inspect the six actual P9 recovery cases, 11 actual P8 pre-dispatch cases and original P6 fault/correction with clearly labeled synthetic boundary control. The replay logic is self-contained and makes no live model or Sentry calls.
+- Open the [no-login Trace Assurance site](https://trace-assurance.dolepee.com/) with distinct [Replay](https://trace-assurance.dolepee.com/replay/), [Recovery](https://trace-assurance.dolepee.com/recovery/), [Evidence](https://trace-assurance.dolepee.com/evidence/) and [Verify](https://trace-assurance.dolepee.com/verify/) pages, or open the full [judge-replay.html](judge-replay.html) locally, or rebuild `python -B build_judge_replay.py . --p8 --p9 > judge-replay.html`. Inspect the six actual P9 recovery cases, 11 actual P8 pre-dispatch cases and original P6 fault/correction with clearly labeled synthetic boundary control. The replay logic is self-contained and makes no live model or Sentry calls.
 - Run `python -B verify_all.py` for 72 standard-library unit tests plus the recorded P6, P7, P8 and P9 structural verifier checks. No API key, model or Sentry login.
 - [Challenge article](https://dev.to/qdee/two-tool-calls-five-green-spans-the-wrong-queue-2kf) · [Original demo (before P8/P9)](https://youtu.be/asYQ-IsTDkY).
+
+The public website is five independent HTML routes. To reproduce its static bundle from the exact verified offline reviewer, run `python -B build_site.py . pages-build` into a fresh directory. The existing single-file offline reviewer remains unchanged; only the Replay route executes its original embedded scripts. Run `python -B -m unittest -v test_site` for the route and evidence-preservation checks.
 
 The replay's P8 and P9 panels are deliberately scoped to their separate local actual cohorts. The separate P7/P8/P9 hosted graph and gate detail observations are recorded below; these are not live calls from the replay.
 
