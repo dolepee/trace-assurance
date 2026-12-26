@@ -1,0 +1,328 @@
+{
+  "actual_native_dispatches": 32,
+  "attempted_workflows": 16,
+  "cases": [
+    {
+      "case_id": "H01",
+      "direct_mapping_result": "MISMATCH",
+      "local_sdk_span_count": 5,
+      "mode": "controlled_completion_order",
+      "native_dispatches": 2,
+      "native_trace_id": "256c6e1093cd42e28aa694b2dc6028b7",
+      "native_usage": {
+        "completion_tokens": 48,
+        "prompt_tokens": 507,
+        "total_tokens": 555
+      },
+      "observed_fault_injected": true,
+      "ordinary_trace_baseline": "GREEN",
+      "semantic_answer_correct": false,
+      "strict_answer_correct": false,
+      "strict_verifier_verdict": "DELIVERED_TOOL_RESULT_MISMATCH"
+    },
+    {
+      "case_id": "H01",
+      "direct_mapping_result": "MATCH",
+      "local_sdk_span_count": 5,
+      "mode": "healthy_by_id",
+      "native_dispatches": 2,
+      "native_trace_id": "8d871b1e19f34972b942bef683838390",
+      "native_usage": {
+        "completion_tokens": 48,
+        "prompt_tokens": 507,
+        "total_tokens": 555
+      },
+      "observed_fault_injected": false,
+      "ordinary_trace_baseline": "GREEN",
+      "semantic_answer_correct": true,
+      "strict_answer_correct": false,
+      "strict_verifier_verdict": "EXACT_SCOPED_MODEL_AND_TOOL_DELIVERY"
+    },
+    {
+      "case_id": "H02",
+      "direct_mapping_result": "MATCH",
+      "local_sdk_span_count": 5,
+      "mode": "healthy_by_id",
+      "native_dispatches": 2,
+      "native_trace_id": "48871381bca94619a43e9a3eead4c564",
+      "native_usage": {
+        "completion_tokens": 48,
+        "prompt_tokens": 507,
+        "total_tokens": 555
+      },
+      "observed_fault_injected": false,
+      "ordinary_trace_baseline": "GREEN",
+      "semantic_answer_correct": true,
+      "strict_answer_correct": false,
+      "strict_verifier_verdict": "EXACT_SCOPED_MODEL_AND_TOOL_DELIVERY"
+    },
+    {
+      "case_id": "H02",
+      "direct_mapping_result": "MATCH",
+      "local_sdk_span_count": 5,
+      "mode": "controlled_completion_order",
+      "native_dispatches": 2,
+      "native_trace_id": "337e371ec8f5475299eb1a213304ad8a",
+      "native_usage": {
+        "completion_tokens": 48,
+        "prompt_tokens": 507,
+        "total_tokens": 555
+      },
+      "observed_fault_injected": false,
+      "ordinary_trace_baseline": "GREEN",
+      "semantic_answer_correct": true,
+      "strict_answer_correct": false,
+      "strict_verifier_verdict": "EXACT_SCOPED_MODEL_AND_TOOL_DELIVERY"
+    },
+    {
+      "case_id": "H03",
+      "direct_mapping_result": "MISMATCH",
+      "local_sdk_span_count": 5,
+      "mode": "controlled_completion_order",
+      "native_dispatches": 2,
+      "native_trace_id": "466f1728b9fb4809acc6560a9de46bc2",
+      "native_usage": {
+        "completion_tokens": 48,
+        "prompt_tokens": 506,
+        "total_tokens": 554
+      },
+      "observed_fault_injected": true,
+      "ordinary_trace_baseline": "GREEN",
+      "semantic_answer_correct": false,
+      "strict_answer_correct": false,
+      "strict_verifier_verdict": "DELIVERED_TOOL_RESULT_MISMATCH"
+    },
+    {
+      "case_id": "H03",
+      "direct_mapping_result": "MATCH",
+      "local_sdk_span_count": 5,
+      "mode": "healthy_by_id",
+      "native_dispatches": 2,
+      "native_trace_id": "5b7d93f6d28141889a7cedb8c86707f0",
+      "native_usage": {
+        "completion_tokens": 48,
+        "prompt_tokens": 506,
+        "total_tokens": 554
+      },
+      "observed_fault_injected": false,
+      "ordinary_trace_baseline": "GREEN",
+      "semantic_answer_correct": true,
+      "strict_answer_correct": false,
+      "strict_verifier_verdict": "EXACT_SCOPED_MODEL_AND_TOOL_DELIVERY"
+    },
+    {
+      "case_id": "H04",
+      "direct_mapping_result": "MATCH",
+      "local_sdk_span_count": 5,
+      "mode": "healthy_by_id",
+      "native_dispatches": 2,
+      "native_trace_id": "2b6e553d7dba4a9daaab9d84644534b2",
+      "native_usage": {
+        "completion_tokens": 48,
+        "prompt_tokens": 507,
+        "total_tokens": 555
+      },
+      "observed_fault_injected": false,
+      "ordinary_trace_baseline": "GREEN",
+      "semantic_answer_correct": true,
+      "strict_answer_correct": false,
+      "strict_verifier_verdict": "EXACT_SCOPED_MODEL_AND_TOOL_DELIVERY"
+    },
+    {
+      "case_id": "H04",
+      "direct_mapping_result": "MATCH",
+      "local_sdk_span_count": 5,
+      "mode": "controlled_completion_order",
+      "native_dispatches": 2,
+      "native_trace_id": "0ab9ffeaf1484a6e872a4a78131f5153",
+      "native_usage": {
+        "completion_tokens": 48,
+        "prompt_tokens": 507,
+        "total_tokens": 555
+      },
+      "observed_fault_injected": false,
+      "ordinary_trace_baseline": "GREEN",
+      "semantic_answer_correct": true,
+      "strict_answer_correct": false,
+      "strict_verifier_verdict": "EXACT_SCOPED_MODEL_AND_TOOL_DELIVERY"
+    },
+    {
+      "case_id": "H05",
+      "direct_mapping_result": "MATCH",
+      "local_sdk_span_count": 5,
+      "mode": "healthy_by_id",
+      "native_dispatches": 2,
+      "native_trace_id": "88cd1d56755241b6b4ca3ae907ce1abb",
+      "native_usage": {
+        "completion_tokens": 48,
+        "prompt_tokens": 508,
+        "total_tokens": 556
+      },
+      "observed_fault_injected": false,
+      "ordinary_trace_baseline": "GREEN",
+      "semantic_answer_correct": true,
+      "strict_answer_correct": false,
+      "strict_verifier_verdict": "EXACT_SCOPED_MODEL_AND_TOOL_DELIVERY"
+    },
+    {
+      "case_id": "H05",
+      "direct_mapping_result": "MISMATCH",
+      "local_sdk_span_count": 5,
+      "mode": "controlled_completion_order",
+      "native_dispatches": 2,
+      "native_trace_id": "37a9aac146454b75a7a804fec5ccbf7f",
+      "native_usage": {
+        "completion_tokens": 47,
+        "prompt_tokens": 508,
+        "total_tokens": 555
+      },
+      "observed_fault_injected": true,
+      "ordinary_trace_baseline": "GREEN",
+      "semantic_answer_correct": null,
+      "strict_answer_correct": false,
+      "strict_verifier_verdict": "DELIVERED_TOOL_RESULT_MISMATCH"
+    },
+    {
+      "case_id": "H06",
+      "direct_mapping_result": "MATCH",
+      "local_sdk_span_count": 5,
+      "mode": "controlled_completion_order",
+      "native_dispatches": 2,
+      "native_trace_id": "72a3d1f1bc7c4d36b658e44e2115c1cf",
+      "native_usage": {
+        "completion_tokens": 48,
+        "prompt_tokens": 506,
+        "total_tokens": 554
+      },
+      "observed_fault_injected": false,
+      "ordinary_trace_baseline": "GREEN",
+      "semantic_answer_correct": true,
+      "strict_answer_correct": false,
+      "strict_verifier_verdict": "EXACT_SCOPED_MODEL_AND_TOOL_DELIVERY"
+    },
+    {
+      "case_id": "H06",
+      "direct_mapping_result": "MATCH",
+      "local_sdk_span_count": 5,
+      "mode": "healthy_by_id",
+      "native_dispatches": 2,
+      "native_trace_id": "f9484c1a920c444f96fe977a5c4963f8",
+      "native_usage": {
+        "completion_tokens": 48,
+        "prompt_tokens": 506,
+        "total_tokens": 554
+      },
+      "observed_fault_injected": false,
+      "ordinary_trace_baseline": "GREEN",
+      "semantic_answer_correct": true,
+      "strict_answer_correct": false,
+      "strict_verifier_verdict": "EXACT_SCOPED_MODEL_AND_TOOL_DELIVERY"
+    },
+    {
+      "case_id": "H07",
+      "direct_mapping_result": "MISMATCH",
+      "local_sdk_span_count": 5,
+      "mode": "controlled_completion_order",
+      "native_dispatches": 2,
+      "native_trace_id": "164c74b8c1614c56b8da1d6bced89623",
+      "native_usage": {
+        "completion_tokens": 48,
+        "prompt_tokens": 507,
+        "total_tokens": 555
+      },
+      "observed_fault_injected": true,
+      "ordinary_trace_baseline": "GREEN",
+      "semantic_answer_correct": false,
+      "strict_answer_correct": false,
+      "strict_verifier_verdict": "DELIVERED_TOOL_RESULT_MISMATCH"
+    },
+    {
+      "case_id": "H07",
+      "direct_mapping_result": "MATCH",
+      "local_sdk_span_count": 5,
+      "mode": "healthy_by_id",
+      "native_dispatches": 2,
+      "native_trace_id": "5f3365943a3145568b4a509922dcb78c",
+      "native_usage": {
+        "completion_tokens": 48,
+        "prompt_tokens": 507,
+        "total_tokens": 555
+      },
+      "observed_fault_injected": false,
+      "ordinary_trace_baseline": "GREEN",
+      "semantic_answer_correct": true,
+      "strict_answer_correct": false,
+      "strict_verifier_verdict": "EXACT_SCOPED_MODEL_AND_TOOL_DELIVERY"
+    },
+    {
+      "case_id": "H08",
+      "direct_mapping_result": "MATCH",
+      "local_sdk_span_count": 5,
+      "mode": "healthy_by_id",
+      "native_dispatches": 2,
+      "native_trace_id": "4c375e4897204f3cb29d203f310a16d4",
+      "native_usage": {
+        "completion_tokens": 48,
+        "prompt_tokens": 507,
+        "total_tokens": 555
+      },
+      "observed_fault_injected": false,
+      "ordinary_trace_baseline": "GREEN",
+      "semantic_answer_correct": true,
+      "strict_answer_correct": false,
+      "strict_verifier_verdict": "EXACT_SCOPED_MODEL_AND_TOOL_DELIVERY"
+    },
+    {
+      "case_id": "H08",
+      "direct_mapping_result": "MATCH",
+      "local_sdk_span_count": 5,
+      "mode": "controlled_completion_order",
+      "native_dispatches": 2,
+      "native_trace_id": "e3ef3e65abc94d7ea628184bde397cb4",
+      "native_usage": {
+        "completion_tokens": 48,
+        "prompt_tokens": 507,
+        "total_tokens": 555
+      },
+      "observed_fault_injected": false,
+      "ordinary_trace_baseline": "GREEN",
+      "semantic_answer_correct": true,
+      "strict_answer_correct": false,
+      "strict_verifier_verdict": "EXACT_SCOPED_MODEL_AND_TOOL_DELIVERY"
+    }
+  ],
+  "controlled_actual_mismatch": 4,
+  "direct_mapping_parity": 16,
+  "exact_delivery": 12,
+  "hosted_readback": {
+    "all_trace_ids_exact_local": true,
+    "five_spans_per_trace": true,
+    "observed_span_count": 80,
+    "observed_trace_ids": 16,
+    "source": "Signed-in Sentry Explore UI readback by independent coordinator; exact per-span attribute matching not claimed by this summary.",
+    "status": "independent UI graph count/identity match"
+  },
+  "local_sdk_spans": 80,
+  "native_token_totals": {
+    "completion": 767,
+    "prompt": 8110,
+    "total": 8877
+  },
+  "ordinary_trace_green": 16,
+  "preregistration_sha256": "8b5020438d03fa034a5f217ef8f2db7725c91f47ace99075f2b2c95460a18a00",
+  "scope": "Fresh repeat of the original frozen 16 synthetic workflows, same cases and model, not 16 new distinct test cases. Genuine local native model calls and actual SDK traces. Owner transmission of minimized original spans, no raw prompts or model text; independent hosted graph readback separate.",
+  "semantic_answers": {
+    "correct": 12,
+    "unclassified": 1,
+    "wrong": 3
+  },
+  "source_result_sha256": "d37cf2001f8ea6194e4807f833fc03f0c97297893c41e3fb71b54987a89188e1",
+  "strict_answer_correct": 0,
+  "transport": {
+    "exact_minimized_frames": 30,
+    "http_200": 30,
+    "journal_sha256": "c4b2295a5a556b797b2834895cb18640caa0b5d61076e0f4d6c82c5af8932e6b",
+    "no_retry": true,
+    "transport_success_not_indexing": true
+  }
+}

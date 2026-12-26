@@ -1,0 +1,215 @@
+{
+  "hosted_gate_detail_readback": {
+    "all_decision_reason_dispatch_boolean_status_matched": true,
+    "all_trace_and_gate_ids_matched": true,
+    "allowed_response_id_and_usage_present": 5,
+    "allowed_second_chat_token_values_matched": true,
+    "blocked_response_id_and_normal_token_usage_absent": 6,
+    "cases": [
+      {
+        "decision": "BLOCK_MISMATCH",
+        "dispatch_authorized": false,
+        "gate_span_id": "8983ff814ed24d27",
+        "hosted_normal_token_usage_present": false,
+        "hosted_observed_second_chat_tokens": null,
+        "hosted_response_id_present": false,
+        "reason": "delivered_result",
+        "status": "error",
+        "trace_id": "77000124057d43b38ca041cb684ec442"
+      },
+      {
+        "decision": "ALLOW",
+        "dispatch_authorized": true,
+        "gate_span_id": "b8d212bbe7caf239",
+        "hosted_normal_token_usage_present": true,
+        "hosted_observed_second_chat_tokens": {
+          "input": 284,
+          "output": 8
+        },
+        "hosted_response_id_present": true,
+        "reason": "exact_scoped_pre_dispatch",
+        "status": "ok",
+        "trace_id": "f53e0d7be3d94365a1d38aaa47a30682"
+      },
+      {
+        "decision": "BLOCK_MISMATCH",
+        "dispatch_authorized": false,
+        "gate_span_id": "96c1f0ec807e2f46",
+        "hosted_normal_token_usage_present": false,
+        "hosted_observed_second_chat_tokens": null,
+        "hosted_response_id_present": false,
+        "reason": "delivered_result",
+        "status": "error",
+        "trace_id": "47bedc3a321444a8aafa6dccd4bb4810"
+      },
+      {
+        "decision": "ALLOW",
+        "dispatch_authorized": true,
+        "gate_span_id": "bd6215299e6e2760",
+        "hosted_normal_token_usage_present": true,
+        "hosted_observed_second_chat_tokens": {
+          "input": 283,
+          "output": 8
+        },
+        "hosted_response_id_present": true,
+        "reason": "exact_scoped_pre_dispatch",
+        "status": "ok",
+        "trace_id": "bb20846724804b379a02ac5e8c37b03c"
+      },
+      {
+        "decision": "BLOCK_MISMATCH",
+        "dispatch_authorized": false,
+        "gate_span_id": "bacdd9b5bf60cab7",
+        "hosted_normal_token_usage_present": false,
+        "hosted_observed_second_chat_tokens": null,
+        "hosted_response_id_present": false,
+        "reason": "delivered_result",
+        "status": "error",
+        "trace_id": "f5e16d7c0d184416afd18654a56e14ac"
+      },
+      {
+        "decision": "ALLOW",
+        "dispatch_authorized": true,
+        "gate_span_id": "9a41f1bf414c4680",
+        "hosted_normal_token_usage_present": true,
+        "hosted_observed_second_chat_tokens": {
+          "input": 285,
+          "output": 8
+        },
+        "hosted_response_id_present": true,
+        "reason": "exact_scoped_pre_dispatch",
+        "status": "ok",
+        "trace_id": "0a6da6060a6b40ed9e967d3fb7e92fbf"
+      },
+      {
+        "decision": "BLOCK_MISMATCH",
+        "dispatch_authorized": false,
+        "gate_span_id": "b741ab82e4e79847",
+        "hosted_normal_token_usage_present": false,
+        "hosted_observed_second_chat_tokens": null,
+        "hosted_response_id_present": false,
+        "reason": "delivered_result",
+        "status": "error",
+        "trace_id": "d598e826c285437fb92ed04adfffa92d"
+      },
+      {
+        "decision": "ALLOW",
+        "dispatch_authorized": true,
+        "gate_span_id": "a4e3910804e7d29b",
+        "hosted_normal_token_usage_present": true,
+        "hosted_observed_second_chat_tokens": {
+          "input": 284,
+          "output": 8
+        },
+        "hosted_response_id_present": true,
+        "reason": "exact_scoped_pre_dispatch",
+        "status": "ok",
+        "trace_id": "a3436312cf4141af8f0db0cca5e3f606"
+      },
+      {
+        "decision": "BLOCK_UNKNOWN",
+        "dispatch_authorized": false,
+        "gate_span_id": "a8e59d192f09be6a",
+        "hosted_normal_token_usage_present": false,
+        "hosted_observed_second_chat_tokens": null,
+        "hosted_response_id_present": false,
+        "reason": "callback_telemetry",
+        "status": "error",
+        "trace_id": "68cd261a18434a3c88e0463cac51d55f"
+      },
+      {
+        "decision": "BLOCK_UNKNOWN",
+        "dispatch_authorized": false,
+        "gate_span_id": "a1eacc734213126b",
+        "hosted_normal_token_usage_present": false,
+        "hosted_observed_second_chat_tokens": null,
+        "hosted_response_id_present": false,
+        "reason": "callback_telemetry",
+        "status": "error",
+        "trace_id": "36b5eb5912b84a6a957309e8acf6758e"
+      },
+      {
+        "decision": "ALLOW",
+        "dispatch_authorized": true,
+        "gate_span_id": "8480fabab8b96b08",
+        "hosted_normal_token_usage_present": true,
+        "hosted_observed_second_chat_tokens": {
+          "input": 284,
+          "output": 8
+        },
+        "hosted_response_id_present": true,
+        "reason": "exact_scoped_pre_dispatch",
+        "status": "ok",
+        "trace_id": "e0c44dbd8c564baa9420cd74f408cfba"
+      }
+    ],
+    "full_all_span_comparison_not_claimed": true,
+    "gate_span_count": 11,
+    "response_model_may_exist_even_when_blocked": true,
+    "source": "Independent coordinator checked each exact gate span in signed-in Sentry UI detail view; this summary records those observations beside exact local evidence. Not an API event export."
+  },
+  "hosted_graph_readback": {
+    "chart_aggregate_initially_stale": true,
+    "five_spans_per_trace": true,
+    "observed_total_spans": 55,
+    "original_capture_time_displayed": true,
+    "per_span_attributes_independently_matched": false,
+    "source": "Independent coordinator signed-in Sentry Explore exact trace links/row counts",
+    "trace_ids_exact_match": 11,
+    "traces": [
+      {
+        "observed_span_count": 5,
+        "trace_id": "77000124057d43b38ca041cb684ec442"
+      },
+      {
+        "observed_span_count": 5,
+        "trace_id": "f53e0d7be3d94365a1d38aaa47a30682"
+      },
+      {
+        "observed_span_count": 5,
+        "trace_id": "47bedc3a321444a8aafa6dccd4bb4810"
+      },
+      {
+        "observed_span_count": 5,
+        "trace_id": "bb20846724804b379a02ac5e8c37b03c"
+      },
+      {
+        "observed_span_count": 5,
+        "trace_id": "f5e16d7c0d184416afd18654a56e14ac"
+      },
+      {
+        "observed_span_count": 5,
+        "trace_id": "0a6da6060a6b40ed9e967d3fb7e92fbf"
+      },
+      {
+        "observed_span_count": 5,
+        "trace_id": "d598e826c285437fb92ed04adfffa92d"
+      },
+      {
+        "observed_span_count": 5,
+        "trace_id": "a3436312cf4141af8f0db0cca5e3f606"
+      },
+      {
+        "observed_span_count": 5,
+        "trace_id": "68cd261a18434a3c88e0463cac51d55f"
+      },
+      {
+        "observed_span_count": 5,
+        "trace_id": "36b5eb5912b84a6a957309e8acf6758e"
+      },
+      {
+        "observed_span_count": 5,
+        "trace_id": "e0c44dbd8c564baa9420cd74f408cfba"
+      }
+    ]
+  },
+  "scope": "P8 owner transport outcome and separately observed signed-in hosted graph count/identity and exact gate detail fields, as independently observed by coordinator. No full all-span or raw-message matching asserted. Actual local dispatch evidence is the pinned local P8 artifact.",
+  "source_local_evidence_sha256": "9b17ec298ef8c2e98b27591aa8176eb0418b026218f832a1dddf9471a8d67b79",
+  "transport": {
+    "frames": 16,
+    "http_200": 16,
+    "journal_sha256": "a1099d1c9292757c89b99e181b83a8d87733dd93255956837fc310c36990da68",
+    "never_retry": true,
+    "rate_limit_headers": 0
+  }
+}
